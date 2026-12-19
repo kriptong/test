@@ -1,0 +1,2160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ТЗ на прототипирование — Мультиагентная ИИ-платформа (Стилист · Маркетолог · Репетитор)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<main class="deck-viewport">
+  <div class="deck-stage" id="deckStage">
+
+    <!-- ==================== SLIDE 1: COVER ==================== -->
+    <section class="slide dark active" data-title="Обложка и концепт" data-chapter="Введение">
+      <div class="row" style="justify-content: space-between; margin-bottom: 10px;">
+        <span class="slide-eyebrow dark-pill">● ТЗ на прототипирование UX/UI · 2026</span>
+        <span class="badge dark mono">18 слайдов · Интерактивный разбор экранов</span>
+      </div>
+
+      <div class="cover-layout">
+        <div>
+          <h1 class="cover-title">
+            Интерфейс<br />
+            мультиагентной<br />
+            <span class="cover-gradient">ИИ-платформы</span>
+          </h1>
+          <p class="cover-lead">
+            Анализ передового опыта <strong>gen.ai</strong> и мировых GenAI-продуктов, архитектура главного хаба и пошаговые экраны взаимодействия с тремя специализированными агентами — готовый бриф для дизайнера и команды прототипирования.
+          </p>
+
+          <div class="row-wrap" style="margin-top: 24px; gap: 10px;">
+            <span class="badge dark" style="padding: 6px 12px; font-size: 11.5px;">✓ Бенчмарк gen.ai и рынка</span>
+            <span class="badge dark" style="padding: 6px 12px; font-size: 11.5px;">✓ 14+ графических экранов</span>
+            <span class="badge dark" style="padding: 6px 12px; font-size: 11.5px;">✓ Интерактивные демо (слайды 6, 10, 13, 15)</span>
+          </div>
+
+          <div style="margin-top: 30px; display: flex; align-items: center; gap: 18px; color: #94a3b8; font-size: 12px;">
+            <span>Навигация: <strong style="color:#f8fafc;">← / →</strong> или <strong style="color:#f8fafc;">Пробел</strong></span>
+            <span>·</span>
+            <span>Сетка слайдов: <strong style="color:#f8fafc;">G</strong></span>
+            <span>·</span>
+            <span>Экспорт в PDF: кнопка внизу</span>
+          </div>
+        </div>
+
+        <div class="cover-agent-stack">
+          <div class="cover-agent-card">
+            <div class="agent-icon-sq stylist">✦</div>
+            <div>
+              <div style="font-size: 11px; color: #f9a8d4; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;">Агент 01 · B2C / Lifestyle</div>
+              <div style="font-size: 18px; font-weight: 800; color: #fff; margin: 2px 0;">Стилист и фото-ателье</div>
+              <div style="font-size: 12.5px; color: #cbd5e1; line-height: 1.38;">Образ, цветотип, капсула и неразрушающая ретушь фото «До / После»</div>
+            </div>
+          </div>
+
+          <div class="cover-agent-card">
+            <div class="agent-icon-sq marketer">↗</div>
+            <div>
+              <div style="font-size: 11px; color: #93c5fd; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;">Агент 02 · Business / Growth</div>
+              <div style="font-size: 18px; font-weight: 800; color: #fff; margin: 2px 0;">Маркетолог</div>
+              <div style="font-size: 12.5px; color: #cbd5e1; line-height: 1.38;">Рекомендации по продукту, матрица креативов и безопасный запуск рекламы</div>
+            </div>
+          </div>
+
+          <div class="cover-agent-card">
+            <div class="agent-icon-sq tutor">◆</div>
+            <div>
+              <div style="font-size: 11px; color: #6ee7b7; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;">Агент 03 · EdTech / Family</div>
+              <div style="font-size: 18px; font-weight: 800; color: #fff; margin: 2px 0;">Репетитор для школьников</div>
+              <div style="font-size: 12.5px; color: #cbd5e1; line-height: 1.38;">Сократовское обучение без списывания + прозрачный кабинет родителя</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Рабочий концепт «Мой ИИ — Единый хаб агентов»</span>
+        <span>Нажмите → чтобы перейти к постановке задачи</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 2: BRIEF & GOALS ==================== -->
+    <section class="slide" data-title="Постановка задачи и цели" data-chapter="Бриф">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow">01 · Контекст и постановка задачи</span>
+          <h2 class="slide-title">Зачем нужен специальный UX для трёх разных агентов</h2>
+          <p class="slide-sub">Обычный «белый чат с пустым полем ввода» проваливается, когда продукт объединяет лайфстайл, бизнес и детей</p>
+        </div>
+        <span class="slide-num-badge">02 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card-tint-stylist">
+            <div class="row" style="margin-bottom: 6px;">
+              <span class="agent-icon-sq sm stylist">✦</span>
+              <strong style="font-size: 14px; color: var(--stylist);">Стилист — визуальная задача</strong>
+            </div>
+            <p class="card-text">Пользователю неудобно описывать вкус текстом. Нужны референсы, палитры, гардеробный Canvas, тёмная фото-студия и честный слайдер «До / После».</p>
+            <div style="margin-top: 8px;"><span class="badge stylist">Риск: приватность фото, фейк-ретушь</span></div>
+          </div>
+
+          <div class="card-tint-marketer">
+            <div class="row" style="margin-bottom: 6px;">
+              <span class="agent-icon-sq sm marketer">↗</span>
+              <strong style="font-size: 14px; color: var(--marketer);">Маркетолог — цена ошибки в ₽</strong>
+            </div>
+            <p class="card-text">Нужен не «текст ради текста», а структурированный бриф, пачка гипотез по углам, проверка фактов (grounding) и обязательный QA-гейт перед запуском бюджета.</p>
+            <div style="margin-top: 8px;"><span class="badge marketer">Риск: слив бюджета, выдумки, модерация</span></div>
+          </div>
+
+          <div class="card-tint-tutor">
+            <div class="row" style="margin-bottom: 6px;">
+              <span class="agent-icon-sq sm tutor">◆</span>
+              <strong style="font-size: 14px; color: var(--tutor);">Репетитор — доверие родителя</strong>
+            </div>
+            <p class="card-text">Если ИИ просто выдаёт ответ, ребёнок списывает и отставание растёт. Нужен Сократовский режим подсказок, интерактивная доска и дашборд контроля.</p>
+            <div style="margin-top: 8px;"><span class="badge tutor">Риск: списывание, галлюцинации, возраст</span></div>
+          </div>
+        </div>
+
+        <div class="grid-2 fill" style="margin-top: 4px;">
+          <div class="card col">
+            <div class="card-title-lg">4 задачи для прототипирования</div>
+            <ul class="check-list" style="gap: 10px; margin-top: 4px;">
+              <li><span class="check-ic">1</span><span><strong>Спроектировать главный хаб</strong> — понятный выбор агента, готовые сценарии-черновики (draft chips) и единое поле ввода с автомаршрутизацией.</span></li>
+              <li><span class="check-ic">2</span><span><strong>Создать специализированные рабочие столы</strong> — у каждого агента единый каркас оболочки, но свой Canvas под тип результата (фото / креативы / доска).</span></li>
+              <li><span class="check-ic">3</span><span><strong>Встроить механизмы доверия и контроля</strong> — план шагов до запуска, стоимость в кредитах, Checkpoint перед действием, Undo/откат и родительский lock.</span></li>
+              <li><span class="check-ic">4</span><span><strong>Охватить не-идеальные состояния</strong> — стриминг прогресса, частичный сбой инструмента, кнопка «Стоп для всех» и пустые экраны.</span></li>
+            </ul>
+          </div>
+
+          <div class="card col" style="justify-content: space-between; background: linear-gradient(155deg, #0f172a 0%, #1e293b 100%); color: #f8fafc; border-color: #1e293b;">
+            <div>
+              <span class="badge dark" style="margin-bottom: 10px;">Ключевой инсайт исследования</span>
+              <div style="font-size: 20px; font-weight: 800; line-height: 1.3; color: #fff;">
+                «Чат — это транспорт, а продукт — это <span style="color:#a5b4fc;">артефакт</span> и <span style="color:#6ee7b7;">контролируемый процесс</span>»
+              </div>
+              <p style="font-size: 12.5px; color: #cbd5e1; margin-top: 10px; line-height: 1.48;">
+                Поэтому в прототипе диалог никогда не живёт в одиночестве: справа всегда отображается живой результат — образ, матрица объявлений или пошаговый разбор уравнения.
+              </p>
+            </div>
+            <div class="grid-3" style="gap: 10px; margin-top: 14px;">
+              <div style="background: rgba(255,255,255,0.08); border-radius: 10px; padding: 10px;">
+                <div class="kpi-num" style="color: #a5b4fc; font-size: 24px;">14+</div>
+                <div class="kpi-label" style="color:#cbd5e1;">ключевых экранов в ТЗ</div>
+              </div>
+              <div style="background: rgba(255,255,255,0.08); border-radius: 10px; padding: 10px;">
+                <div class="kpi-num" style="color: #f9a8d4; font-size: 24px;">&lt;90 с</div>
+                <div class="kpi-label" style="color:#cbd5e1;">цель Time-to-First-Value</div>
+              </div>
+              <div style="background: rgba(255,255,255,0.08); border-radius: 10px; padding: 10px;">
+                <div class="kpi-num" style="color: #6ee7b7; font-size: 24px;">4 нед.</div>
+                <div class="kpi-label" style="color:#cbd5e1;">цикл прототипа и тестов</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Постановка задачи</span>
+        <span>Источник принципа: Orbix Studio & Kanopy Labs Agentic UX Guide (2026)</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 3: GEN.AI ANALYSIS ==================== -->
+    <section class="slide" data-title="Анализ gen.ai (Picsart Studio)" data-chapter="gen.ai & UX">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow">02 · Разбор эталона — gen.ai (Picsart Gen AI Studio)</span>
+          <h2 class="slide-title">Что делает опыт gen.ai сильным и что берём к себе</h2>
+          <p class="slide-sub">Анализ реального интерфейса gen.ai: запуск агентов через готовые сценарии, разделение ролей и прозрачные кредиты</p>
+        </div>
+        <span class="slide-num-badge">03 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="grid-12-8 fill">
+          <!-- Left: Reconstructed pattern of gen.ai -->
+          <div class="app-frame dark-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">https://gen.ai/app/agents?agentId=brand-builder&amp;view=chat&amp;draft=...</div>
+              <span class="chrome-label" style="color:#a5b4fc;">Реконструкция паттерна gen.ai</span>
+            </div>
+            <div style="padding: 20px; display: flex; flex-direction: column; gap: 16px; flex: 1;">
+              <div style="text-align: center;">
+                <div style="font-size: 11px; color: #94a3b8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;">Стартовый экран студии</div>
+                <div style="font-size: 24px; font-weight: 800; color: #fff; margin-top: 4px;">Опишите идею — мы сделаем остальное</div>
+              </div>
+
+              <!-- Pills like gen.ai -->
+              <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;">
+                <span style="padding: 6px 12px; border-radius: 999px; background:#232a3d; border:1px solid #4f46e5; color:#fff; font-size:11px; font-weight:700;">✦ E-commerce</span>
+                <span style="padding: 6px 12px; border-radius: 999px; background:#1b2030; border:1px solid #2e3750; color:#cbd5e1; font-size:11px; font-weight:600;">Commercial</span>
+                <span style="padding: 6px 12px; border-radius: 999px; background:#1b2030; border:1px solid #2e3750; color:#cbd5e1; font-size:11px; font-weight:600;">Social Media</span>
+                <span style="padding: 6px 12px; border-radius: 999px; background:#1b2030; border:1px solid #2e3750; color:#cbd5e1; font-size:11px; font-weight:600;">Branding</span>
+                <span style="padding: 6px 12px; border-radius: 999px; background:#1b2030; border:1px solid #2e3750; color:#cbd5e1; font-size:11px; font-weight:600;">Presentations</span>
+                <span style="padding: 6px 12px; border-radius: 999px; background:#1b2030; border:1px solid #2e3750; color:#cbd5e1; font-size:11px; font-weight:600;">Reels</span>
+              </div>
+
+              <!-- Two-mode callout -->
+              <div class="grid-2" style="gap: 12px; margin-top: 4px;">
+                <div style="background: #1a2133; border: 1px solid #3b4666; border-radius: 12px; padding: 12px;">
+                  <div style="font-size: 10.5px; color: #f9a8d4; font-weight: 800; text-transform: uppercase;">Режим: AI Agents</div>
+                  <div style="font-size: 13px; font-weight: 700; color: #fff; margin: 4px 0;">Проект от плана до результата</div>
+                  <div style="font-size: 11px; color: #94a3b8; line-height: 1.4;">Многошаговый пайплайн: клик по плитке открывает чат с <code style="color:#c4b5fd;">draft=</code> готовым брифом.</div>
+                </div>
+                <div style="background: #1a2133; border: 1px solid #3b4666; border-radius: 12px; padding: 12px;">
+                  <div style="font-size: 10.5px; color: #6ee7b7; font-weight: 800; text-transform: uppercase;">Режим: AI Playground</div>
+                  <div style="font-size: 13px; font-weight: 700; color: #fff; margin: 4px 0;">Сравнение моделей side-by-side</div>
+                  <div style="font-size: 11px; color: #94a3b8; line-height: 1.4;">Один промпт одновременно прогоняется через несколько моделей (Kling, Veo, Flux, GPT Image) для выбора лучшего результата.</div>
+                </div>
+              </div>
+
+              <div style="background: #111520; border: 1px dashed #3b4666; border-radius: 12px; padding: 12px; display:flex; align-items:center; justify-content:space-between; gap:12px;">
+                <div>
+                  <div style="font-size: 11px; color: #cbd5e1; font-weight: 700;">Compute-aware UX: оплата кредитами</div>
+                  <div style="font-size: 10.5px; color: #94a3b8;">Пользователь видит цену запуска до клика — в зависимости от модели и настроек</div>
+                </div>
+                <span class="badge dark mono" style="color:#fcd34d; border-color:rgba(252,211,77,0.35);">4 кред. / запуск</span>
+              </div>
+
+              <div style="margin-top: auto; font-size: 10.5px; color: #94a3b8; text-align: center;">
+                Browser-first: нулевая установка · работает на десктопе и мобильном · быстрый вход в первый результат
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Transfer matrix -->
+          <div class="card col" style="justify-content: space-between;">
+            <div>
+              <div class="card-title-lg" style="margin-bottom: 10px;">Перенос лучших практик gen.ai в наш сервис</div>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Паттерн gen.ai</th>
+                    <th>Как адаптируем под 3 агента</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Чипы с предзаполненным <span class="mono">draft=</span></strong></td>
+                    <td>На карточках Стилиста, Маркетолога и Репетитора — по 3 кликабельных сценария, снимающих «страх чистого листа».</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Разделение «Агент» vs «Инструмент»</strong></td>
+                    <td>Сложные задачи (капсула, кампания, тема к контрольной) идут по шагам; разовые действия (быстрая ретушь, 1 заголовок) — в 1 клик.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Side-by-side сравнение</strong></td>
+                    <td>В Стилисте — «До/После» и 2 образа рядом; в Маркетологе — матрица 3 углов креатива; в Репетиторе — 2 способа объяснения.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Прозрачная цена в кредитах</strong></td>
+                    <td>Плавающий бейдж стоимости на кнопке запуска (например, <span class="mono">2 кред.</span> за ретушь, <span class="mono">3 000 ₽</span> тест-лимит рекламы).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Что нужно усилить</strong></td>
+                    <td>gen.ai сфокусирован на медиа-производстве. Для <strong>Маркетолога</strong> добавляем grounding/QA-гейты, для <strong>Репетитора</strong> — Сократовский контроль и кабинет родителя.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="card-tint-hub" style="font-size: 11.5px; color: #312e81; line-height: 1.4;">
+              <strong>Вывод:</strong> формула старта «Агент-карточка → готовый черновик → прозрачный план → артефакт» напрямую решает задачу быстрого входа в наш сервис.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Источник: анализ лендинга и UX-архитектуры https://gen.ai/ (Picsart, Inc.)</span>
+        <span>Следующий слайд: широкий бенчмарк лидеров GenAI по 3 доменам</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 4: MARKET BENCHMARK ==================== -->
+    <section class="slide" data-title="Бенчмарк GenAI и 6 принципов UX" data-chapter="gen.ai & UX">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow">02 · Бенчмарк передового опыта GenAI (2025–2026)</span>
+          <h2 class="slide-title">Эталонные паттерны по каждому домену и 6 принципов</h2>
+          <p class="slide-sub">Синтез лучших решений из продуктовых хабов, фото-редакторов, рекламных платформ и ИИ-тьюторов</p>
+        </div>
+        <span class="slide-num-badge">04 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="card" style="padding: 10px 14px;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th style="width: 15%;">Направление</th>
+                <th style="width: 24%;">Продукты-эталоны</th>
+                <th style="width: 34%;">Сильный UX-паттерн</th>
+                <th style="width: 27%;">Решение для нашего прототипа</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge hub">Хаб и оркестрация</span></td>
+                <td><strong>gen.ai</strong>, ChatGPT (GPTs), Claude Projects, Perplexity Spaces</td>
+                <td>Ролевые пространства с памятью контекста, предзаполненные стартовые промпты, показ активного агента и передачи задачи (handoff).</td>
+                <td>Единое умное окно ввода + автомаршрутизатор + наглядная карточка передачи между агентами.</td>
+              </tr>
+              <tr>
+                <td><span class="badge stylist">Стилист и фото</span></td>
+                <td><strong>gen.ai</strong>, Retake AI, Afterlight, Lightroom UX</td>
+                <td>Тёмный интерфейс (Darkroom) для честного цвета, неразрушающий стек правок (Edit Stack), пиксельно-точный слайдер «До/После».</td>
+                <td>Разделить подбор образа (светлый Lookboard) и ретушь (тёмная студия с ползунком «До/После»).</td>
+              </tr>
+              <tr>
+                <td><span class="badge marketer">Маркетолог и ads</span></td>
+                <td><strong>Creatify</strong>, Zeely, Meta Advantage+, sub-agent workflows</td>
+                <td>Структурированный бриф до генерации, пакетная генерация по углам (боль/выгода/доказательство), QA-гейт и малый smoke-тест.</td>
+                <td>Суб-агентный пайплайн: Бриф → Продуктовые УТП → Матрица креативов → Подтверждение бюджета.</td>
+              </tr>
+              <tr>
+                <td><span class="badge tutor">Репетитор EdTech</span></td>
+                <td><strong>Khanmigo</strong>, Duolingo Max, Claude Learning Mode, NotebookLM</td>
+                <td>Сократовский метод (вопрос вместо ответа), RAG по школьной программе, эталонное решение «под капотом», дашборд родителя.</td>
+                <td>Запрет прямых ответов + лестница подсказок + OCR тетради + родительские лимиты и тепловая карта.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-top: 2px;">
+          6 универсальных принципов Agentic UX, обязательных для всех экранов
+        </div>
+
+        <div class="grid-3 fill" style="gap: 12px;">
+          <div class="card-sm col" style="gap:4px;">
+            <div class="row"><span class="step-num hub">1</span><strong style="font-size: 13px;">Plan-then-Execute</strong></div>
+            <p class="card-text">Для сложных задач агент сначала показывает редактируемый план шагов — пользователь одобряет или правит до запуска.</p>
+          </div>
+          <div class="card-sm col" style="gap:4px;">
+            <div class="row"><span class="step-num hub">2</span><strong style="font-size: 13px;">Human-in-the-Loop (Gates)</strong></div>
+            <p class="card-text">Обязательная пауза перед действиями с риском: списание денег, публикация рекламы, удаление исходников, отправка данных.</p>
+          </div>
+          <div class="card-sm col" style="gap:4px;">
+            <div class="row"><span class="step-num hub">3</span><strong style="font-size: 13px;">Видимость шагов и причин</strong></div>
+            <p class="card-text">Человекопонятный статус («Анализирую 42 отзыва»), источники/цитаты, маркировка «Гипотеза» — доверие растёт, когда видно «почему».</p>
+          </div>
+          <div class="card-sm col" style="gap:4px;">
+            <div class="row"><span class="step-num hub">4</span><strong style="font-size: 13px;">Двухуровневый Undo / Rewind</strong></div>
+            <p class="card-text">Откат последнего шага (например, фильтр кожи) и откат всего сценария — с честной пометкой, если действие необратимо.</p>
+          </div>
+          <div class="card-sm col" style="gap:4px;">
+            <div class="row"><span class="step-num hub">5</span><strong style="font-size: 13px;">Interrupt &amp; Steer + Stop All</strong></div>
+            <p class="card-text">Всегда видимая кнопка остановки и возможность скорректировать курс на ходу без потери уже готовой части работы.</p>
+          </div>
+          <div class="card-sm col" style="gap:4px;">
+            <div class="row"><span class="step-num hub">6</span><strong style="font-size: 13px;">Honest Failure Recovery</strong></div>
+            <p class="card-text">Не «Что-то пошло не так», а чёткое разделение: что выполнено, какой шаг упал и 3 кнопки (Повторить / Изменить / Откатить).</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Источники: Google Cloud GenAI UX, Nielsen UX Roundup (2026), AYDesign, Kanopy Labs, Harvard Physics AI Tutor RCT (2025)</span>
+        <span>Следующий слайд: информационная архитектура</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 5: INFORMATION ARCHITECTURE ==================== -->
+    <section class="slide" data-title="Информационная архитектура" data-chapter="Архитектура">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow">03 · Информационная архитектура и единый каркас</span>
+          <h2 class="slide-title">Три агента как один продукт: трёхуровневая архитектура</h2>
+          <p class="slide-sub">Единая оболочка снижает порог обучения, а специализированные Canvas подстраиваются под задачу каждого агента</p>
+        </div>
+        <span class="slide-num-badge">05 / 18</span>
+      </div>
+
+      <div class="slide-body" style="justify-content: space-between;">
+        <!-- Architecture Diagram -->
+        <div class="card" style="padding: 16px 20px; display:flex; flex-direction:column; gap:12px;">
+          <!-- Layer 1 -->
+          <div style="background: var(--hub-soft); border: 1.5px solid var(--hub-border); border-radius: 12px; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; gap: 16px;">
+            <div class="row" style="gap: 12px;">
+              <div class="agent-icon-sq hub" style="width:40px; height:40px; font-size:18px;">◎</div>
+              <div>
+                <div style="font-size: 10px; font-weight: 800; color: var(--hub); text-transform: uppercase; letter-spacing: 0.06em;">Уровень 1 · Единая точка входа</div>
+                <div style="font-size: 15px; font-weight: 800; color: var(--ink);">Главный хаб + Оркестратор интентов</div>
+              </div>
+            </div>
+            <div class="row-wrap">
+              <span class="badge hub">Omni-Input + файлы</span>
+              <span class="badge hub">Карточки агентов + draft chips</span>
+              <span class="badge hub">Профили: Личный / Бизнес / Семья</span>
+              <span class="badge hub">Трей фоновых задач</span>
+            </div>
+          </div>
+
+          <div style="text-align: center; font-size: 12px; font-weight: 800; color: var(--muted); letter-spacing: 0.04em;">
+            ↓ Маршрутизация по выбору пользователя, автоопределение или цепочка Handoff ↓
+          </div>
+
+          <!-- Layer 2 -->
+          <div class="grid-3" style="gap: 14px;">
+            <div class="card-tint-stylist" style="border-width: 1.5px;">
+              <div class="row" style="margin-bottom: 6px;">
+                <span class="dot stylist"></span>
+                <strong style="font-size: 13px; color: var(--stylist);">Workspace: Стилист</strong>
+              </div>
+              <div style="font-size: 11.5px; color: var(--ink-2); line-height: 1.4;">
+                • Загрузка фото и гайд по свету<br />
+                • Цветотип + капсула (Lookboard)<br />
+                • Darkroom-студия «До / После»<br />
+                • Edit Stack + экспорт 1:1 / 4:5 / 9:16
+              </div>
+            </div>
+            <div class="card-tint-marketer" style="border-width: 1.5px;">
+              <div class="row" style="margin-bottom: 6px;">
+                <span class="dot marketer"></span>
+                <strong style="font-size: 13px; color: var(--marketer);">Workspace: Маркетолог</strong>
+              </div>
+              <div style="font-size: 11.5px; color: var(--ink-2); line-height: 1.4;">
+                • Структурированный бриф + URL<br />
+                • УТП, ценовой тест, сегменты ЦА<br />
+                • Матрица креативов по углам<br />
+                • QA-чеклист + Checkpoint бюджета
+              </div>
+            </div>
+            <div class="card-tint-tutor" style="border-width: 1.5px;">
+              <div class="row" style="margin-bottom: 6px;">
+                <span class="dot tutor"></span>
+                <strong style="font-size: 13px; color: var(--tutor);">Workspace: Репетитор</strong>
+              </div>
+              <div style="font-size: 11.5px; color: var(--ink-2); line-height: 1.4;">
+                • Класс, предмет, OCR тетради<br />
+                • Сократовский диалог + доска<br />
+                • Мини-квиз и закрытие сессии<br />
+                • Кабинет родителя и карта пробелов
+              </div>
+            </div>
+          </div>
+
+          <!-- Layer 3 -->
+          <div style="background: #0f172a; color: #f8fafc; border-radius: 12px; padding: 11px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+            <div style="font-size: 11px; font-weight: 800; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.06em;">Уровень 3 · Общая платформа</div>
+            <div class="row-wrap" style="gap: 8px;">
+              <span class="badge dark">Память контекста: Гардероб · Бренд-кит · Класс</span>
+              <span class="badge dark">Кредиты и лимиты</span>
+              <span class="badge dark">Версии и Undo</span>
+              <span class="badge dark">Приватность и Parent Lock</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Unified 3-pane wireframe -->
+        <div class="card grid-12-8" style="align-items: center; gap: 22px; padding: 16px 20px;">
+          <div>
+            <div class="card-title-lg">Сквозной трёхпанельный каркас экрана агента</div>
+            <p class="card-text" style="margin-bottom: 10px;">Освоив одного агента, пользователь мгновенно понимает двух других — меняются только цветовая метка и содержимое правой панели артефакта.</p>
+            <div class="row-wrap" style="gap: 8px;">
+              <span class="badge">1. Навигация и память (220 px)</span>
+              <span class="badge">2. Диалог + план шагов (38%)</span>
+              <span class="badge hub">3. Живой Canvas артефакта (62%)</span>
+            </div>
+          </div>
+
+          <div style="background: #f1f5f9; border: 1.5px solid var(--border-strong); border-radius: 12px; padding: 8px; height: 158px; display: grid; grid-template-columns: 78px 1fr 1.45fr; gap: 8px;">
+            <div style="background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 8px; display:flex; flex-direction:column; gap:5px;">
+              <div style="height: 8px; width: 70%; background: var(--hub); border-radius: 4px;"></div>
+              <div style="height: 6px; width: 90%; background: #e2e8f0; border-radius: 4px; margin-top:4px;"></div>
+              <div style="height: 6px; width: 82%; background: #fbcfe8; border-radius: 4px;"></div>
+              <div style="height: 6px; width: 86%; background: #bfdbfe; border-radius: 4px;"></div>
+              <div style="height: 6px; width: 78%; background: #a7f3d0; border-radius: 4px;"></div>
+              <div style="margin-top:auto; font-size:8.5px; font-weight:700; color:var(--muted);">Сайдбар</div>
+            </div>
+            <div style="background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 8px; display:flex; flex-direction:column; gap:6px;">
+              <div style="font-size: 9px; font-weight: 800; color: var(--ink);">Диалог + Шаги</div>
+              <div style="height: 18px; width: 76%; margin-left:auto; background: #0f172a; border-radius: 6px;"></div>
+              <div style="height: 26px; width: 90%; background: #eef2ff; border:1px solid #c7d2fe; border-radius: 6px;"></div>
+              <div style="height: 16px; width: 72%; background: #f8fafc; border:1px dashed #cbd5e1; border-radius: 6px;"></div>
+              <div style="margin-top:auto; height: 22px; background: #f1f5f9; border-radius: 6px; border:1px solid var(--border); display:flex; align-items:center; padding-left:6px; font-size:8px; color:var(--muted);">Ввод + Стоп</div>
+            </div>
+            <div style="background: #0f172a; border-radius: 8px; padding: 8px; display:flex; flex-direction:column; gap:6px; color:#f8fafc;">
+              <div class="row" style="justify-content:space-between;">
+                <span style="font-size: 9px; font-weight: 800;">Canvas артефакта</span>
+                <span style="font-size: 8px; background:#334155; padding:1px 5px; border-radius:4px;">Undo · Экспорт</span>
+              </div>
+              <div style="flex:1; background: rgba(255,255,255,0.08); border:1px dashed rgba(255,255,255,0.22); border-radius:7px; display:flex; align-items:center; justify-content:center; font-size:9.5px; color:#cbd5e1; text-align:center; padding:4px;">
+                Lookboard / До-После<br/>Матрица креативов<br/>Интерактивная доска
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Информационная архитектура</span>
+        <span>На мобильном (375px): 2 вкладки «Диалог» / «Результат» + нижний таббар</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 6: MAIN HUB DESKTOP MOCKUP ==================== -->
+    <section class="slide" data-title="Главный хаб и выбор агента (Экран 1)" data-chapter="Главный хаб">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow">04 · Главный интерфейс · Экран 1 (Desktop)</span>
+          <h2 class="slide-title">Главный хаб: умный ввод + 3 агента с готовыми черновиками</h2>
+          <p class="slide-sub">Кликните по любому чипу-сценарию внутри макета — запрос подставится в поле ввода и определится маршрут</p>
+        </div>
+        <span class="slide-num-badge">06 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="app-frame fill">
+          <div class="app-chrome">
+            <div class="win-dots"><span></span><span></span><span></span></div>
+            <div class="chrome-url">app.myai.ru / hub</div>
+            <span class="chrome-label">● Интерактивный макет</span>
+          </div>
+
+          <div class="app-body">
+            <!-- Left Sidebar -->
+            <aside class="hub-sidebar">
+              <div class="row" style="padding: 2px 4px 6px 4px;">
+                <div class="agent-icon-sq sm hub" style="width:24px; height:24px; font-size:12px;">◎</div>
+                <strong style="font-size: 13px; letter-spacing:-0.02em;">Мой ИИ</strong>
+                <span class="badge" style="margin-left:auto; font-size:9px; padding:1px 5px;">Pro</span>
+              </div>
+
+              <button class="mock-btn primary" style="width:100%; justify-content:flex-start;">+ Новая задача</button>
+
+              <div style="font-size:9.5px; font-weight:800; color:var(--muted); text-transform:uppercase; padding: 4px 4px 0 4px;">Агенты</div>
+              <div class="nav-item active"><span class="dot hub"></span>Главный хаб</div>
+              <div class="nav-item"><span class="dot stylist"></span>Стилист</div>
+              <div class="nav-item"><span class="dot marketer"></span>Маркетолог</div>
+              <div class="nav-item"><span class="dot tutor"></span>Репетитор</div>
+
+              <div style="font-size:9.5px; font-weight:800; color:var(--muted); text-transform:uppercase; padding: 6px 4px 0 4px;">Память сервиса</div>
+              <div class="nav-item" style="font-size:10.5px;">◫ Гардероб (14 вещей)</div>
+              <div class="nav-item" style="font-size:10.5px;">◈ Бренд-кит: NORD</div>
+              <div class="nav-item" style="font-size:10.5px;">◔ Профиль: 7 класс</div>
+
+              <div style="margin-top:auto; background:#eef2ff; border:1px solid #c7d2fe; border-radius:10px; padding:8px;">
+                <div class="row" style="justify-content:space-between; font-size:10px; font-weight:800; color:#312e81;">
+                  <span>Кредиты</span><span class="mono">142 / 200</span>
+                </div>
+                <div class="bar-track" style="height:5px; margin-top:5px;">
+                  <div class="bar-fill" style="width:71%; background:var(--hub);"></div>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Main Hub Content -->
+            <div style="flex:1; background:#fafbfe; display:flex; flex-direction:column; padding: 14px 22px 12px 22px; gap: 12px; min-width:0;">
+              <!-- Top bar -->
+              <div class="row" style="justify-content:space-between;">
+                <div class="row" style="gap:6px;">
+                  <span style="font-size:11px; color:var(--muted); font-weight:600;">Контекст:</span>
+                  <span class="badge">Личный ▾</span>
+                  <span class="badge">Бизнес: NORD</span>
+                  <span class="badge tutor">Родитель · PIN</span>
+                </div>
+                <div class="row" style="gap:8px;">
+                  <span class="badge amber">⟳ 1 фоновая задача · 3/5 шагов</span>
+                  <span style="width:26px; height:26px; border-radius:999px; background:#0f172a; color:#fff; font-size:10px; font-weight:800; display:flex; align-items:center; justify-content:center;">АМ</span>
+                </div>
+              </div>
+
+              <!-- Hero Prompt Box -->
+              <div style="text-align:center; margin-top: 2px;">
+                <div style="font-size: 21px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink);">С чего начнём сегодня, Анна?</div>
+                <div style="font-size: 11.5px; color: var(--muted); margin-top: 2px;">Опишите цель своими словами — ИИ сам выберет агента или запустит связку</div>
+              </div>
+
+              <div style="background:#fff; border:1.5px solid #cbd5e1; border-radius:16px; padding:12px 14px; box-shadow: 0 8px 24px rgba(15,23,42,0.06); max-width: 820px; width:100%; margin: 0 auto;">
+                <div id="hubOmniText" style="font-size: 12.5px; color: var(--ink-2); min-height: 22px; line-height: 1.4;">
+                  Сделай фотосессию термокружки NORD в осеннем стиле и подготовь 3 рекламных поста для Telegram
+                </div>
+                <div class="row" style="justify-content:space-between; margin-top: 10px;">
+                  <div class="row" style="gap:6px;">
+                    <span class="mock-btn" style="padding:4px 8px; font-size:10px;">📎 Фото / PDF</span>
+                    <span class="mock-btn" style="padding:4px 8px; font-size:10px;">🔗 Ссылка</span>
+                    <span id="hubRouteBadge" class="badge hub">Автовыбор: Стилист → Маркетолог · ~6 кред.</span>
+                  </div>
+                  <button class="mock-btn primary" style="padding:6px 14px;">Составить план →</button>
+                </div>
+              </div>
+
+              <!-- 3 Agent Cards with Clickable Draft Chips (gen.ai pattern) -->
+              <div class="grid-3" style="gap: 12px; flex:1; min-height:0;">
+                <div class="card hub-agent-card-demo" data-agent="stylist" style="padding:12px 13px; border-color:var(--stylist-border); color:var(--stylist); display:flex; flex-direction:column; gap:7px; background:linear-gradient(180deg, #fff 60%, #fdf2f8 100%);">
+                  <div class="row" style="justify-content:space-between;">
+                    <div class="row">
+                      <span class="agent-icon-sq sm stylist">✦</span>
+                      <strong style="font-size:13.5px; color:var(--ink);">Стилист</strong>
+                    </div>
+                    <span class="badge stylist">Фото + Образ</span>
+                  </div>
+                  <p style="font-size:10.5px; color:var(--ink-2); line-height:1.35;">Подбор капсулы, разбор цветотипа и деликатная ретушь снимков «До/После».</p>
+                  <div style="font-size:9.5px; font-weight:800; color:var(--muted); text-transform:uppercase; margin-top:2px;">Быстрый старт (draft):</div>
+                  <div class="col" style="gap:4px;">
+                    <button class="draft-chip stylist" data-draft-agent="stylist" data-draft-prompt="Собери деловую капсулу из 5 вещей под мой цветотип на осень, бюджет до 35 000 ₽">↗ Капсула на осень до 35 000 ₽</button>
+                    <button class="draft-chip stylist" data-draft-agent="stylist" data-draft-prompt="Отретушируй портрет для LinkedIn: выровняй свет, убери блики, тёплый студийный фон">↗ Портрет для резюме и соцсетей</button>
+                    <button class="draft-chip stylist" data-draft-agent="stylist" data-draft-prompt="Разбери фото из моего гардероба и предложи 6 готовых сочетаний на неделю">↗ 6 образов из моего гардероба</button>
+                  </div>
+                </div>
+
+                <div class="card hub-agent-card-demo" data-agent="marketer" style="padding:12px 13px; border-color:var(--marketer-border); color:var(--marketer); display:flex; flex-direction:column; gap:7px; background:linear-gradient(180deg, #fff 60%, #eff6ff 100%);">
+                  <div class="row" style="justify-content:space-between;">
+                    <div class="row">
+                      <span class="agent-icon-sq sm marketer">↗</span>
+                      <strong style="font-size:13.5px; color:var(--ink);">Маркетолог</strong>
+                    </div>
+                    <span class="badge marketer">Рост + Ads</span>
+                  </div>
+                  <p style="font-size:10.5px; color:var(--ink-2); line-height:1.35;">Аудит продукта и УТП, батч-креативы по углам и план запуска с QA-проверкой.</p>
+                  <div style="font-size:9.5px; font-weight:800; color:var(--muted); text-transform:uppercase; margin-top:2px;">Быстрый старт (draft):</div>
+                  <div class="col" style="gap:4px;">
+                    <button class="draft-chip marketer" data-draft-agent="marketer" data-draft-prompt="Проанализируй отзывы о термокружке NORD и предложи 3 сильных УТП и ценовой тест">↗ Найти боли и УТП по отзывам</button>
+                    <button class="draft-chip marketer" data-draft-agent="marketer" data-draft-prompt="Сгенерируй 6 рекламных креативов для Telegram Ads и VK по 3 разным углам">↗ 6 креативов для Telegram и VK</button>
+                    <button class="draft-chip marketer" data-draft-agent="marketer" data-draft-prompt="Собери медиаплан smoke-теста на 15 000 ₽ с чеклистом модерации">↗ План smoke-теста на 15 000 ₽</button>
+                  </div>
+                </div>
+
+                <div class="card hub-agent-card-demo" data-agent="tutor" style="padding:12px 13px; border-color:var(--tutor-border); color:var(--tutor); display:flex; flex-direction:column; gap:7px; background:linear-gradient(180deg, #fff 60%, #ecfdf5 100%);">
+                  <div class="row" style="justify-content:space-between;">
+                    <div class="row">
+                      <span class="agent-icon-sq sm tutor">◆</span>
+                      <strong style="font-size:13.5px; color:var(--ink);">Репетитор</strong>
+                    </div>
+                    <span class="badge tutor">Сократ 1–11 кл.</span>
+                  </div>
+                  <p style="font-size:10.5px; color:var(--ink-2); line-height:1.35;">Закрытие пробелов по предметам наводящими вопросами + отчёт для родителей.</p>
+                  <div style="font-size:9.5px; font-weight:800; color:var(--muted); text-transform:uppercase; margin-top:2px;">Быстрый старт (draft):</div>
+                  <div class="col" style="gap:4px;">
+                    <button class="draft-chip tutor" data-draft-agent="tutor" data-draft-prompt="Помоги сыну (7 класс) разобраться с задачей 2(x − 3) = 10 по шагам, без готового ответа">↗ Разобрать уравнение по фото</button>
+                    <button class="draft-chip tutor" data-draft-agent="tutor" data-draft-prompt="Проверь пробелы по дробям за 6–7 класс и составь план из 3 мини-уроков по 15 минут">↗ Найти пробелы к контрольной</button>
+                    <button class="draft-chip tutor" data-draft-agent="tutor" data-draft-prompt="Объясни тему «Сила трения» на понятных примерах из спорта с мини-квизом">↗ Объяснить физику на примерах</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Recent Artifacts Strip -->
+              <div class="row" style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:7px 12px; justify-content:space-between; font-size:10.5px;">
+                <strong style="color:var(--muted); text-transform:uppercase; font-size:9.5px;">Недавние артефакты:</strong>
+                <span class="badge stylist">Капсула «Офис осень» · 5 вещей</span>
+                <span class="badge marketer">РК «NORD Launch» · на согласовании</span>
+                <span class="badge tutor">Алгебра 7 кл. · +19% за неделю</span>
+                <span style="color:var(--hub); font-weight:700;">Вся библиотека →</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Совет для прототипирования: чипы «Быстрый старт» кликабельны — попробуйте переключить сценарий выше</span>
+        <span>Паттерн вдохновлён gen.ai (draft URLs) + Claude Projects</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 7: HUB HANDOFF & MOBILE ==================== -->
+    <section class="slide" data-title="Автомаршрутизация, Handoff и Mobile" data-chapter="Главный хаб">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow">04 · Главный интерфейс · Экран 2 (Multi-Agent Handoff + Mobile)</span>
+          <h2 class="slide-title">Когда задача требует связки агентов — прозрачная передача</h2>
+          <p class="slide-sub">Один ведущий Оркестратор общается с пользователем, показывает передачу контекста и останавливается перед риском</p>
+        </div>
+        <span class="slide-num-badge">07 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="row fill" style="gap: 18px; align-items: stretch;">
+          <!-- Desktop Multi-Agent Handoff Screen -->
+          <div class="app-frame" style="flex:1;">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / runs / nord-campaign-04</div>
+              <span class="chrome-label">Связка: Стилист → Маркетолог</span>
+            </div>
+            <div style="padding: 16px 18px; display:flex; flex-direction:column; gap:12px; flex:1; background:#fafbfe;">
+              <!-- Header Control Bar -->
+              <div class="row" style="justify-content:space-between; background:#fff; border:1px solid var(--border); border-radius:12px; padding:10px 14px;">
+                <div>
+                  <div style="font-size:10px; color:var(--muted); font-weight:700; text-transform:uppercase;">Запрос пользователя · Plan-then-Execute</div>
+                  <div style="font-size:13.5px; font-weight:800;">«Фотосессия термокружки NORD и 3 рекламных поста для Telegram»</div>
+                </div>
+                <div class="row" style="gap:6px;">
+                  <span class="badge amber mono">~6 кред.</span>
+                  <button class="mock-btn" style="border-color:var(--red-border); color:var(--red); background:var(--red-soft);">■ Остановить всех</button>
+                </div>
+              </div>
+
+              <!-- Horizontal Swimlane Visualization -->
+              <div style="display:grid; grid-template-columns: 1fr 124px 1fr 124px 0.92fr; gap:8px; align-items:center; flex:1;">
+                <!-- Lane 1: Stylist -->
+                <div class="card-tint-stylist col" style="height:100%; justify-content:space-between;">
+                  <div>
+                    <div class="row" style="justify-content:space-between; margin-bottom:6px;">
+                      <span class="badge stylist">Шаг 1 · Готово ✓</span>
+                      <span class="mono" style="font-size:10px; color:var(--muted);">14 сек</span>
+                    </div>
+                    <div style="font-size:13.5px; font-weight:800; color:var(--ink);">Агент «Стилист»</div>
+                    <p style="font-size:11px; color:var(--ink-2); margin-top:4px; line-height:1.38;">Создал 2 визуальные сцены в палитре бренда (студия + уютное утро) и выровнял цвет.</p>
+                    <div class="row" style="gap:6px; margin-top:10px;">
+                      <img src="assets/marketer-product.jpg" alt="Студийный кадр" style="width:76px; height:76px; border-radius:8px; object-fit:cover; border:1px solid var(--stylist-border);" />
+                      <img src="assets/marketer-lifestyle.jpg" alt="Лайфстайл кадр" style="width:76px; height:76px; border-radius:8px; object-fit:cover; border:1px solid var(--stylist-border);" />
+                    </div>
+                  </div>
+                  <div class="row" style="justify-content:space-between;">
+                    <span style="font-size:10px; color:var(--stylist); font-weight:700;">Показать детали шага</span>
+                    <span class="badge">Undo</span>
+                  </div>
+                </div>
+
+                <!-- Handoff Arrow 1 -->
+                <div style="text-align:center; display:flex; flex-direction:column; gap:5px; align-items:center;">
+                  <div style="font-size:9px; font-weight:800; text-transform:uppercase; color:var(--hub);">Handoff</div>
+                  <div style="width:100%; height:2px; background:linear-gradient(90deg, var(--stylist), var(--marketer)); position:relative;">
+                    <span style="position:absolute; right:-2px; top:-8px; color:var(--marketer); font-weight:800;">▸</span>
+                  </div>
+                  <div style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:5px 6px; font-size:9.5px; color:var(--ink-2); line-height:1.25;">
+                    2 фото + HEX палитра + формат 1:1
+                  </div>
+                </div>
+
+                <!-- Lane 2: Marketer -->
+                <div class="card-tint-marketer col" style="height:100%; justify-content:space-between; border-width:1.5px;">
+                  <div>
+                    <div class="row" style="justify-content:space-between; margin-bottom:6px;">
+                      <span class="badge marketer">Шаг 2 · В работе ⟳</span>
+                      <span class="mono" style="font-size:10px; color:var(--marketer);">2 / 3</span>
+                    </div>
+                    <div style="font-size:13.5px; font-weight:800; color:var(--ink);">Агент «Маркетолог»</div>
+                    <p style="font-size:11px; color:var(--ink-2); margin-top:4px; line-height:1.38;">Принял визуалы и собирает 3 угла для Telegram Ads:</p>
+                    <div class="col" style="gap:5px; margin-top:8px;">
+                      <div style="background:#fff; border:1px solid var(--marketer-border); border-radius:7px; padding:5px 7px; font-size:10px;">✓ Угол 1: Боль («кофе в рюкзаке»)</div>
+                      <div style="background:#fff; border:1px solid var(--marketer-border); border-radius:7px; padding:5px 7px; font-size:10px;">✓ Угол 2: Цифра («тепло 12 часов»)</div>
+                      <div style="background:#e0f2fe; border:1px dashed var(--marketer); border-radius:7px; padding:5px 7px; font-size:10px; font-weight:700;">⟳ Проверка лимита символов…</div>
+                    </div>
+                  </div>
+                  <button class="mock-btn" style="width:100%; font-size:10px;">Поправить тон: сделать короче</button>
+                </div>
+
+                <!-- Handoff Arrow 2 -->
+                <div style="text-align:center; display:flex; flex-direction:column; gap:5px; align-items:center;">
+                  <div style="font-size:9px; font-weight:800; text-transform:uppercase; color:var(--amber);">Pause</div>
+                  <div style="width:100%; height:2px; background:repeating-linear-gradient(90deg, var(--amber) 0 6px, transparent 6px 10px);"></div>
+                  <div style="background:var(--amber-soft); border:1px solid var(--amber-border); border-radius:8px; padding:5px 6px; font-size:9.5px; color:#92400e; line-height:1.25;">
+                    Точка риска: публикация
+                  </div>
+                </div>
+
+                <!-- Checkpoint Gate -->
+                <div class="card-tint-amber col" style="height:100%; justify-content:space-between; border-width:1.5px;">
+                  <div>
+                    <span class="badge amber" style="margin-bottom:6px;">⚠ Checkpoint</span>
+                    <div style="font-size:13px; font-weight:800; color:#78350f;">Подтверждение человека</div>
+                    <p style="font-size:10.5px; color:#92400e; margin-top:5px; line-height:1.38;">Выгрузить черновик кампании? Бюджет 9 000 ₽ не списывается без вашего клика.</p>
+                  </div>
+                  <div class="col" style="gap:5px;">
+                    <button class="mock-btn marketer" style="width:100%; font-size:10.5px;">Утвердить ✓</button>
+                    <button class="mock-btn" style="width:100%; font-size:10px;">Изменить план</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Transcript note -->
+              <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:9px 12px; font-size:11px; color:var(--ink-2); display:flex; align-items:center; justify-content:space-between;">
+                <span><strong>Правило UX:</strong> пользователю не показываются технические JSON-логи агентов — только смысловые события («Начал · Передал · Ждёт одобрения · Готово»).</span>
+                <span class="badge hub">Детали 1 клик</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile Adaptation Frame -->
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-notch">
+                <span>9:41</span>
+                <div class="phone-pill"></div>
+                <span>5G</span>
+              </div>
+              <div style="padding:10px 12px; display:flex; flex-direction:column; gap:9px; flex:1;">
+                <div class="row" style="justify-content:space-between;">
+                  <strong style="font-size:13px;">Мой ИИ</strong>
+                  <span class="badge hub" style="font-size:9px; padding:2px 6px;">142 кред.</span>
+                </div>
+                <div style="font-size:15px; font-weight:800; line-height:1.2;">Выберите агента</div>
+
+                <div class="card-tint-stylist" style="padding:8px 10px; border-radius:10px;">
+                  <div class="row" style="gap:6px;"><span class="dot stylist"></span><strong style="font-size:11.5px;">Стилист</strong><span style="margin-left:auto; font-size:9px; color:var(--stylist); font-weight:700;">Фото</span></div>
+                  <div style="font-size:9.5px; color:var(--muted); margin-top:2px;">Ретушь · Капсула · Цвет</div>
+                </div>
+                <div class="card-tint-marketer" style="padding:8px 10px; border-radius:10px;">
+                  <div class="row" style="gap:6px;"><span class="dot marketer"></span><strong style="font-size:11.5px;">Маркетолог</strong><span style="margin-left:auto; font-size:9px; color:var(--marketer); font-weight:700;">Ads</span></div>
+                  <div style="font-size:9.5px; color:var(--muted); margin-top:2px;">УТП · Креативы · Запуск</div>
+                </div>
+                <div class="card-tint-tutor" style="padding:8px 10px; border-radius:10px;">
+                  <div class="row" style="gap:6px;"><span class="dot tutor"></span><strong style="font-size:11.5px;">Репетитор</strong><span style="margin-left:auto; font-size:9px; color:var(--tutor); font-weight:700;">7 кл.</span></div>
+                  <div style="font-size:9.5px; color:var(--muted); margin-top:2px;">Скан тетради · Сократ</div>
+                </div>
+
+                <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:7px 9px; font-size:9.5px; color:var(--muted);">
+                  Спросите или загрузите фото…
+                  <div class="row" style="margin-top:6px; justify-content:space-between;">
+                    <span>📷 Камера</span>
+                    <span class="badge hub" style="font-size:8.5px; padding:1px 6px;">Авто →</span>
+                  </div>
+                </div>
+
+                <div style="font-size:9px; font-weight:800; color:var(--muted); text-transform:uppercase;">Фон · 1 задача</div>
+                <div style="background:var(--amber-soft); border:1px solid var(--amber-border); border-radius:8px; padding:6px 8px; font-size:9.5px; color:#92400e;">
+                  ⟳ NORD: 2 из 3 шагов · открыть
+                </div>
+              </div>
+              <div class="phone-tabbar">
+                <div class="active">◎ Хаб</div>
+                <div>◫ Проекты</div>
+                <div>★ Память</div>
+                <div>◔ Профиль</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Главный хаб — мультиагентная координация и адаптив</span>
+        <span>Следующий раздел: Агент 1 «Стилист» (образ, имидж, фото-ретушь)</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 8: STYLIST CONCEPT & FLOW ==================== -->
+    <section class="slide" data-title="Стилист: концепция и CJM" data-chapter="Агент 1 · Стилист">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow stylist">05 · Агент 1 «Стилист» — образ, имидж и обработка фото</span>
+          <h2 class="slide-title">Четыре шага от «нечего надеть» до готового кадра</h2>
+          <p class="slide-sub">Комбинация светлого имидж-ателье (Lookboard) и тёмной фото-студии (Darkroom) для точной оценки цвета</p>
+        </div>
+        <span class="slide-num-badge">08 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="flow-strip">
+          <div class="flow-step" style="border-color: var(--stylist-border);">
+            <span class="step-num stylist">1</span>
+            <strong style="font-size:14px;">Бриф и загрузка</strong>
+            <p class="card-text">Выбор цели (капсула / съёмка / ретушь), фото с подсказкой по свету, бюджет и настройка удаления исходника.</p>
+            <span class="badge stylist" style="margin-top:auto; width:fit-content;">Экран 1</span>
+          </div>
+          <div class="flow-step" style="border-color: var(--stylist-border);">
+            <span class="step-num stylist">2</span>
+            <strong style="font-size:14px;">Имидж-анализ и Lookboard</strong>
+            <p class="card-text">Объяснение цветотипа и силуэта, палитра 4 оттенков, готовая капсула из 5 вещей с заменой поштучно.</p>
+            <span class="badge stylist" style="margin-top:auto; width:fit-content;">Экран 2</span>
+          </div>
+          <div class="flow-step" style="border-color: var(--stylist-border);">
+            <span class="step-num stylist">3</span>
+            <strong style="font-size:14px;">Darkroom «До / После»</strong>
+            <p class="card-text">Тёмный фон, честный слайдер одинакового кропа, неразрушающий стек слоёв правок (Edit Stack) и Undo.</p>
+            <span class="badge stylist" style="margin-top:auto; width:fit-content;">Экран 3 · Live</span>
+          </div>
+          <div class="flow-step" style="border-color: var(--stylist-border);">
+            <span class="step-num stylist">4</span>
+            <strong style="font-size:14px;">Экспорт и передача</strong>
+            <p class="card-text">Пресеты 1:1 / 4:5 / 9:16, честный мета-бейдж ИИ-ретуши, сохранение в Гардероб или Handoff Маркетологу.</p>
+            <span class="badge stylist" style="margin-top:auto; width:fit-content;">Экран 4</span>
+          </div>
+        </div>
+
+        <div class="grid-3 fill" style="margin-top: 6px;">
+          <div class="card col" style="justify-content:space-between;">
+            <div>
+              <div class="card-title" style="color:var(--stylist);">Почему тёмная среда для фото</div>
+              <p class="card-text">Светлый интерфейс визуально искажает восприятие экспозиции и баланса белого. Переключая только этап ретуши в <strong>Darkroom UI</strong>, мы сохраняем точность цвета как в Lightroom и Afterlight.</p>
+            </div>
+            <div style="display:flex; gap:8px; margin-top:10px;">
+              <div style="flex:1; background:#fff; border:1px solid var(--border); border-radius:8px; padding:8px; text-align:center; font-size:10px; font-weight:700;">Шаг 1–2: Светлый<br/><span style="color:var(--muted);">Lookboard</span></div>
+              <div style="flex:1; background:#0f131d; color:#fff; border-radius:8px; padding:8px; text-align:center; font-size:10px; font-weight:700;">Шаг 3–4: Тёмный<br/><span style="color:#f9a8d4;">Darkroom</span></div>
+            </div>
+          </div>
+
+          <div class="card col" style="justify-content:space-between;">
+            <div>
+              <div class="card-title" style="color:var(--stylist);">Правила честного Before/After</div>
+              <ul class="check-list" style="margin-top:6px;">
+                <li><span class="check-ic stylist">✓</span><span><strong>Pixel parity:</strong> идентичный кроп, масштаб, поза и профиль sRGB.</span></li>
+                <li><span class="check-ic stylist">✓</span><span><strong>Заметная ручка ≥44 px</strong> + постоянные подписи «ДО» и «ПОСЛЕ».</span></li>
+                <li><span class="check-ic stylist">✓</span><span><strong>Поддержка клика и ← / →</strong> с клавиатуры (a11y).</span></li>
+                <li><span class="check-ic stylist">✓</span><span><strong>Раскрытие ретуши:</strong> честный маркер «ИИ-обработка света и кожи».</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card col" style="padding:12px; background:var(--stylist-soft); border-color:var(--stylist-border);">
+            <img src="assets/stylist-look.jpg" alt="Капсульный образ flat-lay" style="width:100%; height:190px; object-fit:cover; border-radius:10px; border:1px solid var(--stylist-border);" />
+            <div style="margin-top:8px;">
+              <div style="font-size:12px; font-weight:800; color:var(--stylist);">Пример результата Агента 1</div>
+              <div style="font-size:11px; color:var(--ink-2); line-height:1.35;">Единая цветовая температура, сочетание фактур (шерсть + шёлк + гладкая кожа), без визуального шума.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Агент 1 «Стилист» · Концепция</span>
+        <span>Источник: Nielsen UX Before/After Standards (2026), RevelRaw, Afterlight UX</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 9: STYLIST SCREENS 1-2 ==================== -->
+    <section class="slide" data-title="Стилист: Экраны 1–2 (Бриф и Lookboard)" data-chapter="Агент 1 · Стилист">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow stylist">05 · Агент 1 «Стилист» — Экраны 1 и 2</span>
+          <h2 class="slide-title">Вход без анкетной усталости → объяснимый подбор образа</h2>
+          <p class="slide-sub">Визуальные карточки заменяют длинные текстовые промпты; каждую вещь в капсуле можно заменить в 1 клик</p>
+        </div>
+        <span class="slide-num-badge">09 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="grid-8-12 fill" style="gap: 16px;">
+          <!-- Screen 1: Intake -->
+          <div class="app-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / stylist / new</div>
+              <span class="chrome-label">Шаг 1 · Бриф</span>
+            </div>
+            <div style="padding:14px 16px; display:flex; flex-direction:column; gap:10px; flex:1; background:#fcfbfd;">
+              <div class="row" style="justify-content:space-between;">
+                <strong style="font-size:14px;">Что нужно сделать?</strong>
+                <span class="badge stylist">Шаг 1 из 4</span>
+              </div>
+              <div class="grid-2" style="gap:7px;">
+                <div style="background:var(--stylist-soft); border:1.5px solid var(--stylist); border-radius:10px; padding:8px; font-size:11px; font-weight:700; color:var(--stylist);">✓ Капсула и образ</div>
+                <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:8px; font-size:11px; font-weight:600;">Ретушь фото</div>
+                <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:8px; font-size:11px; font-weight:600;">Подбор под событие</div>
+                <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:8px; font-size:11px; font-weight:600;">Разбор гардероба</div>
+              </div>
+
+              <!-- Upload zone -->
+              <div style="border:1.5px dashed var(--stylist-border); background:#fff; border-radius:12px; padding:10px; display:flex; gap:10px; align-items:center;">
+                <img src="assets/stylist-before.jpg" alt="Загруженное фото" style="width:58px; height:72px; border-radius:8px; object-fit:cover;" />
+                <div style="font-size:10.5px; line-height:1.38;">
+                  <strong style="color:var(--ink);">portrait_daylight.jpg загружен</strong>
+                  <div style="color:var(--tutor); font-weight:700; margin-top:2px;">✓ Свет ровный · лицо по центру</div>
+                  <div style="color:var(--muted);">Совет: добавьте фото в полный рост для оценки пропорций</div>
+                </div>
+              </div>
+
+              <!-- Params -->
+              <div class="col" style="gap:6px; font-size:10.5px;">
+                <div style="font-weight:700; color:var(--muted);">Повод и бюджет</div>
+                <div class="row-wrap">
+                  <span class="badge stylist">Офис / smart-casual</span>
+                  <span class="badge">Осень</span>
+                  <span class="badge">до 35 000 ₽</span>
+                </div>
+              </div>
+
+              <div class="col" style="gap:6px; font-size:10.5px;">
+                <div style="font-weight:700; color:var(--muted);">Стиль-референс (по клику)</div>
+                <div class="row-wrap">
+                  <span class="badge stylist">Тихая роскошь</span>
+                  <span class="badge">Минимализм</span>
+                  <span class="badge">Классика</span>
+                </div>
+              </div>
+
+              <!-- Privacy toggle -->
+              <div style="background:#f8fafc; border:1px solid var(--border); border-radius:9px; padding:8px 10px; font-size:10px; display:flex; align-items:center; justify-content:space-between;">
+                <span>🔒 Удалить исходное фото с серверов через 24 ч</span>
+                <span style="background:var(--tutor); color:#fff; padding:2px 6px; border-radius:999px; font-weight:800;">ВКЛ</span>
+              </div>
+
+              <button class="mock-btn stylist" style="margin-top:auto; width:100%; padding:9px;">Подобрать палитру и капсулу · 2 кред. →</button>
+            </div>
+          </div>
+
+          <!-- Screen 2: Split-View Lookboard -->
+          <div class="app-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / stylist / lookboard-07</div>
+              <span class="chrome-label">Шаг 2 · Разбор и капсула</span>
+            </div>
+            <div class="app-body">
+              <!-- Chat column -->
+              <div style="width: 39%; border-right:1px solid var(--border); padding:12px; display:flex; flex-direction:column; gap:8px; background:#fff;">
+                <div class="row" style="gap:6px;">
+                  <span class="agent-icon-sq sm stylist" style="width:24px; height:24px; font-size:11px;">✦</span>
+                  <strong style="font-size:11.5px;">Агент «Стилист»</strong>
+                </div>
+                <div class="chat-bubble user">Собери деловую капсулу на осень до 35 000 ₽ под мой типаж</div>
+                <div class="chat-bubble ai stylist">
+                  <strong>Ваш цветотип:</strong> мягкое лето / тёплый нейтральный подтон.<br/><br/>
+                  <strong>Почему эта палитра:</strong> тауп и айвори подчёркивают глаза и не спорят с оттенком кожи — в отличие от резкого чёрного.
+                </div>
+                <div style="background:#f8fafc; border:1px solid var(--border); border-radius:9px; padding:7px 9px; font-size:10px;">
+                  <strong style="color:var(--muted);">Быстрые уточнения:</strong>
+                  <div class="row-wrap" style="margin-top:5px;">
+                    <span class="draft-chip stylist" style="font-size:9.5px; padding:2px 7px;">Без каблука</span>
+                    <span class="draft-chip stylist" style="font-size:9.5px; padding:2px 7px;">Дешевле −25%</span>
+                    <span class="draft-chip stylist" style="font-size:9.5px; padding:2px 7px;">Теплее</span>
+                  </div>
+                </div>
+                <div style="margin-top:auto; font-size:9.5px; color:var(--muted); border-top:1px solid var(--border); padding-top:7px;">
+                  ↻ Регенерировано: 1 из 3 вариантов · <strong style="color:var(--stylist);">Сравнить с пред.</strong>
+                </div>
+              </div>
+
+              <!-- Lookboard Canvas -->
+              <div style="flex:1; background:#faf7f5; padding:12px 14px; display:flex; flex-direction:column; gap:10px; min-width:0;">
+                <div class="row" style="justify-content:space-between;">
+                  <strong style="font-size:12.5px;">Капсула «Мягкий офис · Осень»</strong>
+                  <span class="badge stylist">5 вещей → 6 образов</span>
+                </div>
+
+                <!-- Palette swatches -->
+                <div class="row" style="gap:7px;">
+                  <div style="flex:1; height:28px; border-radius:7px; background:#a39382; color:#fff; font-size:9px; font-weight:700; display:flex; align-items:center; justify-content:center;">Тауп</div>
+                  <div style="flex:1; height:28px; border-radius:7px; background:#f5efe4; color:#334155; border:1px solid #d6ccba; font-size:9px; font-weight:700; display:flex; align-items:center; justify-content:center;">Айвори</div>
+                  <div style="flex:1; height:28px; border-radius:7px; background:#3b414c; color:#fff; font-size:9px; font-weight:700; display:flex; align-items:center; justify-content:center;">Графит</div>
+                  <div style="flex:1; height:28px; border-radius:7px; background:#9a5b32; color:#fff; font-size:9px; font-weight:700; display:flex; align-items:center; justify-content:center;">Коньяк</div>
+                </div>
+
+                <img src="assets/stylist-look.jpg" alt="Капсула на осень" style="width:100%; height:172px; object-fit:cover; border-radius:10px; border:1px solid #e6ddd2;" />
+
+                <!-- Item rows with per-item swap -->
+                <div class="col" style="gap:5px; font-size:10.5px;">
+                  <div class="row" style="background:#fff; border:1px solid #e6ddd2; border-radius:8px; padding:5px 8px; justify-content:space-between;">
+                    <span><strong>1.</strong> Жакет шерсть (тауп) · 11 900 ₽</span>
+                    <span class="badge" style="font-size:9px; padding:1px 6px;">↻ Заменить</span>
+                  </div>
+                  <div class="row" style="background:#fff; border:1px solid #e6ddd2; border-radius:8px; padding:5px 8px; justify-content:space-between;">
+                    <span><strong>2.</strong> Топ шёлк (айвори) · 4 500 ₽</span>
+                    <span class="badge" style="font-size:9px; padding:1px 6px;">↻ Заменить</span>
+                  </div>
+                  <div class="row" style="background:#fff; border:1px solid #e6ddd2; border-radius:8px; padding:5px 8px; justify-content:space-between;">
+                    <span><strong>3.</strong> Брюки прямые + лоферы + сумка · 17 200 ₽</span>
+                    <strong style="color:var(--tutor);">Итого: 33 600 ₽</strong>
+                  </div>
+                </div>
+
+                <div class="row" style="margin-top:auto; justify-content:space-between;">
+                  <button class="mock-btn" style="font-size:10px;">Сохранить в Гардероб</button>
+                  <button class="mock-btn stylist" style="font-size:10px;">Перейти к ретуши фото →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Агент 1 «Стилист» · Экраны 1–2</span>
+        <span>Следующий слайд: интерактивная Darkroom-студия «До / После»</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 10: STYLIST DARKROOM LIVE SLIDER ==================== -->
+    <section class="slide dark-clean" data-title="Стилист: Darkroom До/После (Live)" data-chapter="Агент 1 · Стилист">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow dark-pill" style="border-color:rgba(244,114,182,0.4); color:#f9a8d4;">05 · Агент 1 «Стилист» — Экраны 3 и 4 (Darkroom UI)</span>
+          <h2 class="slide-title">Интерактивная студия ретуши «До / После» и экспорт</h2>
+          <p class="slide-sub">Потяните ползунок прямо на слайде и переключайте слои Edit Stack справа — оба фото имеют 100% одинаковый кроп (4:5)</p>
+        </div>
+        <span class="slide-num-badge">10 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="app-frame dark-frame fill">
+          <div class="app-chrome">
+            <div class="win-dots"><span></span><span></span><span></span></div>
+            <div class="chrome-url">app.myai.ru / stylist / darkroom / portrait_04</div>
+            <div class="row" style="margin-left:auto; gap:8px;">
+              <span class="badge dark">↶ Undo</span>
+              <span class="badge dark">↷ Redo</span>
+              <span class="badge dark" style="color:#f9a8d4;">ИИ-ретушь (честный бейдж)</span>
+            </div>
+          </div>
+
+          <div class="app-body" style="background:#0d111a;">
+            <!-- Left: Live Before/After Canvas -->
+            <div style="flex:1; display:flex; align-items:center; justify-content:center; padding:12px 18px; position:relative;">
+              <div class="ba-wrap" id="baWrap" style="--ba-pos: 52%;">
+                <img src="assets/stylist-before.jpg" alt="Исходное фото без ретуши" class="ba-img" />
+                <div class="ba-after-layer" id="baAfterLayer">
+                  <img src="assets/stylist-after.jpg" alt="Обработанное фото с тёплым студийным светом" class="ba-img" />
+                </div>
+                <span class="ba-label left">ДО · Исходник</span>
+                <span class="ba-label right">ПОСЛЕ · ИИ-студия</span>
+                <div class="ba-divider"></div>
+                <div class="ba-handle" aria-hidden="true">⇄</div>
+                <input id="baRange" class="ba-range" type="range" min="0" max="100" value="52" aria-label="Позиция сравнения до и после" />
+                <span class="ba-bottom-pill" id="baPosLabel">Сплит: 52% · перетащите или ← / →</span>
+              </div>
+            </div>
+
+            <!-- Right: Non-Destructive Edit Stack + Export -->
+            <div style="width: 390px; background:#141824; border-left:1px solid #2a334b; padding:14px 16px; display:flex; flex-direction:column; gap:10px; flex-shrink:0;">
+              <div class="row" style="justify-content:space-between;">
+                <strong style="font-size:13px; color:#fff;">Стек правок (Edit Stack)</strong>
+                <span class="badge dark mono" id="baCostLabel" style="color:#fcd34d;">3 кред.</span>
+              </div>
+              <div style="font-size:10.5px; color:#94a3b8; line-height:1.35;">Кликайте по слоям — изменения обратимы и не разрушают оригинал:</div>
+
+              <div class="col" style="gap:6px;">
+                <div class="edit-item" data-edit="light" data-cost="1">
+                  <div>
+                    <div style="font-size:11.5px; font-weight:700; color:#f8fafc;">Ключевой свет и экспозиция</div>
+                    <div style="font-size:9.5px; color:#94a3b8;">Тёплый студийный свет +18% · мягкие тени</div>
+                  </div>
+                  <div class="toggle-sw"></div>
+                </div>
+
+                <div class="edit-item" data-edit="skin" data-cost="1">
+                  <div>
+                    <div style="font-size:11.5px; font-weight:700; color:#f8fafc;">Деликатная ретушь кожи и волос</div>
+                    <div style="font-size:9.5px; color:#94a3b8;">Убраны выбившиеся пряди · текстура сохранена</div>
+                  </div>
+                  <div class="toggle-sw"></div>
+                </div>
+
+                <div class="edit-item" data-edit="color" data-cost="0">
+                  <div>
+                    <div style="font-size:11.5px; font-weight:700; color:#f8fafc;">Цветокоррекция Editorial Warm</div>
+                    <div style="font-size:9.5px; color:#94a3b8;">Палитра кремово-бежевая · sRGB</div>
+                  </div>
+                  <div class="toggle-sw"></div>
+                </div>
+
+                <div class="edit-item" data-edit="bg" data-cost="1">
+                  <div>
+                    <div style="font-size:11.5px; font-weight:700; color:#f8fafc;">Чистый тёплый фон студии</div>
+                    <div style="font-size:9.5px; color:#94a3b8;">Мягкая глубина без артефактов краёв</div>
+                  </div>
+                  <div class="toggle-sw"></div>
+                </div>
+              </div>
+
+              <!-- Quick AI Refine Chips -->
+              <div style="margin-top:2px;">
+                <div style="font-size:9.5px; font-weight:800; color:#94a3b8; text-transform:uppercase; margin-bottom:5px;">Команды агенту:</div>
+                <div class="row-wrap" style="gap:5px;">
+                  <span class="badge dark" style="cursor:pointer;">+ Убрать блики</span>
+                  <span class="badge dark" style="cursor:pointer;">+ Заменить на пиджак</span>
+                  <span class="badge dark" style="cursor:pointer;">+ Золотой час</span>
+                </div>
+              </div>
+
+              <!-- Screen 4 Export Box -->
+              <div style="margin-top:auto; background:#1b2234; border:1px solid #303b57; border-radius:12px; padding:10px 12px; display:flex; flex-direction:column; gap:8px;">
+                <div class="row" style="justify-content:space-between;">
+                  <strong style="font-size:11px; color:#f8fafc;">Экран 4 · Экспорт</strong>
+                  <span style="font-size:9.5px; color:#94a3b8;">sRGB · без потери качества</span>
+                </div>
+                <div class="row" style="gap:5px;">
+                  <span class="badge dark" style="border-color:#ec4899; color:#fff;">4:5 Пост</span>
+                  <span class="badge dark">1:1 Аватар</span>
+                  <span class="badge dark">9:16 Reels</span>
+                  <span class="badge dark">WebP / PNG</span>
+                </div>
+                <div class="row" style="gap:6px;">
+                  <button class="mock-btn stylist" style="flex:1;">Скачать оригинал</button>
+                  <button class="mock-btn dark" style="flex:1;">→ Маркетологу</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Демо: реальная пара изображений (1817×2272 и 921×1152 — точное совпадение 4:5)</span>
+        <span>Следующий раздел: Агент 2 «Маркетолог»</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 11: MARKETER CONCEPT & FLOW ==================== -->
+    <section class="slide" data-title="Маркетолог: концепция и CJM" data-chapter="Агент 2 · Маркетолог">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow marketer">06 · Агент 2 «Маркетолог» — продукт, креатив, запуск рекламы</span>
+          <h2 class="slide-title">Суб-агентный конвейер с жёсткой проверкой фактов и бюджета</h2>
+          <p class="slide-sub">В маркетинге нельзя доверять выдуманной статистике и автозапуску без контроля: строим цепочку от брифа до QA-гейта</p>
+        </div>
+        <span class="slide-num-badge">11 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="flow-strip">
+          <div class="flow-step" style="border-color: var(--marketer-border);">
+            <span class="step-num marketer">1</span>
+            <strong style="font-size:14px;">Продукт-бриф (Lock)</strong>
+            <p class="card-text">Импорт ссылки/CSV или форма: товар, ЦА, боли, цена, площадки, стоп-слова и правила бренда.</p>
+            <span class="badge marketer" style="margin-top:auto; width:fit-content;">Экран 1</span>
+          </div>
+          <div class="flow-step" style="border-color: var(--marketer-border);">
+            <span class="step-num marketer">2</span>
+            <strong style="font-size:14px;">Аудит и УТП</strong>
+            <p class="card-text">Инсайты с источниками (отзывы/данные), 3 варианта позиционирования, гипотезы цены и сегменты ЦА.</p>
+            <span class="badge marketer" style="margin-top:auto; width:fit-content;">Экран 2</span>
+          </div>
+          <div class="flow-step" style="border-color: var(--marketer-border);">
+            <span class="step-num marketer">3</span>
+            <strong style="font-size:14px;">Матрица креативов</strong>
+            <p class="card-text">Пакетная генерация по углам (Боль / Цифра / Соцпруф), счётчик символов под площадку и быстрые вариации.</p>
+            <span class="badge marketer" style="margin-top:auto; width:fit-content;">Экран 3 · Live</span>
+          </div>
+          <div class="flow-step" style="border-color: var(--marketer-border);">
+            <span class="step-num marketer">4</span>
+            <strong style="font-size:14px;">План запуска и QA</strong>
+            <p class="card-text">Воронка Smoke → Обучение → Масштаб, проверка модерации и UTM, Checkpoint подтверждения бюджета.</p>
+            <span class="badge marketer" style="margin-top:auto; width:fit-content;">Экран 4 · Gate</span>
+          </div>
+        </div>
+
+        <div class="grid-2 fill" style="margin-top: 6px;">
+          <div class="card col" style="justify-content:space-between;">
+            <div>
+              <div class="card-title-lg" style="color:var(--marketer);">Паттерн суб-агентов (внутренний пайплайн)</div>
+              <p class="card-text" style="margin-bottom:10px;">Один длинный промпт даёт шаблонные тексты. В интерфейсе Маркетолога работа разделена на 4 понятных модуля, которые выполняются параллельно:</p>
+              <div class="grid-2" style="gap:8px;">
+                <div class="card-tint-marketer" style="padding:10px;"><strong style="font-size:12px;">1. Стратег</strong><div style="font-size:10.5px; color:var(--ink-2); margin-top:2px;">Отзывы, сегменты ЦА, УТП и гипотезы оффера</div></div>
+                <div class="card-tint-marketer" style="padding:10px;"><strong style="font-size:12px;">2. Копирайтер</strong><div style="font-size:10.5px; color:var(--ink-2); margin-top:2px;">Заголовки под лимит символов по разным углам</div></div>
+                <div class="card-tint-marketer" style="padding:10px;"><strong style="font-size:12px;">3. Креативщик</strong><div style="font-size:10.5px; color:var(--ink-2); margin-top:2px;">Пара визуал + копи, форматы 1:1 / 4:5 / 9:16</div></div>
+                <div class="card-tint-amber" style="padding:10px;"><strong style="font-size:12px;">4. QA / Комплаенс</strong><div style="font-size:10.5px; color:#78350f; margin-top:2px;">Стоп-слова, достоверность обещаний, UTM</div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card col" style="justify-content:space-between;">
+            <div>
+              <div class="card-title-lg">Правила доверия (Grounding Rules)</div>
+              <ul class="check-list" style="gap:9px; margin-top:6px;">
+                <li><span class="check-ic marketer">✓</span><span><strong>Маркировка источника:</strong> каждый инсайт помечается бейджем <span class="badge marketer">Из данных (42 отзыва)</span> либо <span class="badge amber">Гипотеза для теста</span>.</span></li>
+                <li><span class="check-ic marketer">✓</span><span><strong>Никаких выдуманных цифр:</strong> если статистики нет, интерфейс просит загрузить CSV или формулирует утверждение как тест.</span></li>
+                <li><span class="check-ic marketer">✓</span><span><strong>Запрет превосходных степеней:</strong> QA автоматически подсвечивает слова «лучший», «гарантия 100%» с кнопкой замены.</span></li>
+                <li><span class="check-ic marketer">✓</span><span><strong>Малый риск старта:</strong> рекомендуемый smoke-тест с жёстким лимитом на каждый вариант перед масштабированием.</span></li>
+              </ul>
+            </div>
+            <div style="font-size:11px; color:var(--muted); border-top:1px solid var(--border); padding-top:8px;">
+              Пример кейса на следующих 2 слайдах: реальный товар <strong>термокружка NORD (2 490 ₽)</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Агент 2 «Маркетолог» · Концепция</span>
+        <span>Источник: Wevion Ad Workflow, MindStudio Sub-Agent Pattern, That'sGonnaHelp (2026)</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 12: MARKETER SCREENS 1-2 ==================== -->
+    <section class="slide" data-title="Маркетолог: Экраны 1–2 (Бриф и УТП)" data-chapter="Агент 2 · Маркетолог">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow marketer">06 · Агент 2 «Маркетолог» — Экраны 1 и 2</span>
+          <h2 class="slide-title">Фиксируем бриф → получаем рекомендации по продукту и офферу</h2>
+          <p class="slide-sub">Агент ссылается на реальные отзывы и честно отделяет факты от гипотез для A/B-теста</p>
+        </div>
+        <span class="slide-num-badge">12 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="grid-8-12 fill" style="gap: 16px;">
+          <!-- Screen 1: Structured Brief -->
+          <div class="app-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / marketer / brief</div>
+              <span class="chrome-label">Шаг 1 · Brief Lock</span>
+            </div>
+            <div style="padding:14px 16px; display:flex; flex-direction:column; gap:8px; flex:1; background:#f8faff;">
+              <div class="row" style="justify-content:space-between;">
+                <strong style="font-size:13.5px;">Бриф кампании</strong>
+                <span class="mock-btn" style="font-size:9.5px; padding:4px 8px;">🔗 Заполнить по URL</span>
+              </div>
+
+              <div class="col" style="gap:3px;">
+                <span style="font-size:9.5px; font-weight:700; color:var(--muted);">Продукт и цена</span>
+                <div style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:6px 9px; font-size:11px; font-weight:600;">Термокружка NORD 380 мл · 2 490 ₽</div>
+              </div>
+              <div class="col" style="gap:3px;">
+                <span style="font-size:9.5px; font-weight:700; color:var(--muted);">Целевая аудитория</span>
+                <div style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:6px 9px; font-size:10.5px;">Офисные сотрудники и водители 24–42 лет, кофе с собой</div>
+              </div>
+              <div class="col" style="gap:3px;">
+                <span style="font-size:9.5px; font-weight:700; color:var(--muted);">Источник правды (Grounding)</span>
+                <div style="background:var(--marketer-soft); border:1px solid var(--marketer-border); border-radius:8px; padding:6px 9px; font-size:10.5px; color:var(--marketer);">📄 otzyvy_ozon_42.csv (42 отзыва) ✓</div>
+              </div>
+              <div class="col" style="gap:3px;">
+                <span style="font-size:9.5px; font-weight:700; color:var(--muted);">Каналы и цель</span>
+                <div class="row-wrap">
+                  <span class="badge marketer">Telegram Ads</span>
+                  <span class="badge marketer">VK Клипы</span>
+                  <span class="badge">Цель: покупки (CPA)</span>
+                </div>
+              </div>
+              <div class="col" style="gap:3px;">
+                <span style="font-size:9.5px; font-weight:700; color:var(--muted);">Стоп-слова и ограничения</span>
+                <div style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:6px 9px; font-size:10.5px; color:var(--red);">Не использовать: «лучшая», «навсегда», скидки &gt;20%</div>
+              </div>
+
+              <div class="card-tint-amber" style="padding:7px 9px; font-size:10px; color:#78350f;">
+                <strong>Бриф блокируется (Brief Lock)</strong> после утверждения — креативщик работает строго внутри этих рамок.
+              </div>
+              <button class="mock-btn marketer" style="margin-top:auto; width:100%; padding:9px;">Утвердить бриф и найти инсайты →</button>
+            </div>
+          </div>
+
+          <!-- Screen 2: Product & Strategy Recommendations -->
+          <div class="app-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / marketer / strategy-nord</div>
+              <span class="chrome-label">Шаг 2 · Продукт и оффер</span>
+            </div>
+            <div class="app-body">
+              <!-- Chat reasoning -->
+              <div style="width: 38%; border-right:1px solid var(--border); padding:12px; display:flex; flex-direction:column; gap:8px; background:#fff;">
+                <div class="row" style="gap:6px;">
+                  <span class="agent-icon-sq sm marketer" style="width:24px; height:24px; font-size:11px;">↗</span>
+                  <strong style="font-size:11.5px;">Агент «Маркетолог»</strong>
+                </div>
+                <div style="font-size:10px; background:#f1f5f9; border-radius:7px; padding:5px 7px; color:var(--muted);">⚙ Tool: <strong>analyze_reviews</strong> · 42 записи · 1.8 с</div>
+                <div class="chat-bubble ai marketer">
+                  <strong>Главный инсайт:</strong> 19 из 42 отзывов хвалят клапан («не пролилась в рюкзаке с ноутбуком»), а 7 жалуются на цену без подарочной коробки.
+                </div>
+                <div class="chat-bubble ai" style="font-size:10.5px;">
+                  <strong>Рекомендация по продукту:</strong> добавьте «набор для подарка (+300 ₽)» — это снимает возражение цены и открывает сегмент B2B/подарков.
+                </div>
+                <div style="margin-top:auto; font-size:9.5px; color:var(--muted); border-top:1px solid var(--border); padding-top:7px;">
+                  Все выводы с метками: <span class="badge marketer" style="font-size:8.5px; padding:1px 5px;">Данные</span> <span class="badge amber" style="font-size:8.5px; padding:1px 5px;">Гипотеза</span>
+                </div>
+              </div>
+
+              <!-- Canvas: Strategy Cards -->
+              <div style="flex:1; background:#f8faff; padding:12px 14px; display:flex; flex-direction:column; gap:9px; min-width:0;">
+                <div class="row" style="justify-content:space-between;">
+                  <strong style="font-size:12.5px;">Продуктовая стратегия · NORD</strong>
+                  <span class="badge marketer">3 УТП для теста</span>
+                </div>
+
+                <div class="col" style="gap:6px;">
+                  <div style="background:#fff; border:1.5px solid var(--marketer); border-radius:10px; padding:8px 10px;">
+                    <div class="row" style="justify-content:space-between;">
+                      <strong style="font-size:11.5px;">УТП 1 · Защита техники</strong>
+                      <span class="badge marketer" style="font-size:9px;">Данные: 19/42</span>
+                    </div>
+                    <div style="font-size:10.5px; color:var(--ink-2); margin-top:2px;">«Клапан 360° — кладёте рядом с ноутбуком без страха пролить кофе»</div>
+                  </div>
+                  <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:8px 10px;">
+                    <div class="row" style="justify-content:space-between;">
+                      <strong style="font-size:11.5px;">УТП 2 · Температура в цифрах</strong>
+                      <span class="badge amber" style="font-size:9px;">Гипотеза</span>
+                    </div>
+                    <div style="font-size:10.5px; color:var(--ink-2); margin-top:2px;">«Горячий кофе спустя 12 ч — от утреннего метро до вечерней планерки»</div>
+                  </div>
+                  <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:8px 10px;">
+                    <div class="row" style="justify-content:space-between;">
+                      <strong style="font-size:11.5px;">УТП 3 · Оффер с комплектом</strong>
+                      <span class="badge amber" style="font-size:9px;">Ценовой тест</span>
+                    </div>
+                    <div style="font-size:10.5px; color:var(--ink-2); margin-top:2px;">«2 кружки + подарочная коробка за 4 490 ₽ (выгода 10% вместо скидки)»</div>
+                  </div>
+                </div>
+
+                <!-- Segment Table -->
+                <table class="data-table" style="font-size:10px; background:#fff; border-radius:8px; overflow:hidden; border:1px solid var(--border);">
+                  <thead>
+                    <tr><th>Сегмент ЦА</th><th>Ключевая боль</th><th>Канал</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>IT / офис</strong></td><td>Страх залить ноутбук</td><td>Telegram Ads</td></tr>
+                    <tr><td><strong>Водители</strong></td><td>Неудобно открывать 1 рукой</td><td>VK Клипы</td></tr>
+                    <tr><td><strong>Подарки</strong></td><td>«Просто кружка» — дорого</td><td>Ретаргетинг</td></tr>
+                  </tbody>
+                </table>
+
+                <div class="row" style="margin-top:auto; justify-content:space-between;">
+                  <span style="font-size:10px; color:var(--muted);">Выбрано 3 угла для креатива</span>
+                  <button class="mock-btn marketer" style="font-size:10.5px;">Сгенерировать матрицу креативов →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Агент 2 «Маркетолог» · Экраны 1–2</span>
+        <span>Следующий слайд: матрица креативов и план запуска с Checkpoint бюджета</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 13: MARKETER SCREENS 3-4 ==================== -->
+    <section class="slide" data-title="Маркетолог: Креативы и QA-запуск (Live)" data-chapter="Агент 2 · Маркетолог">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow marketer">06 · Агент 2 «Маркетолог» — Экраны 3 и 4</span>
+          <h2 class="slide-title">Матрица креативов по углам → QA-проверка и лимит бюджета</h2>
+          <p class="slide-sub">Кликайте «В тесте» на карточках — смета smoke-теста справа пересчитается автоматически</p>
+        </div>
+        <span class="slide-num-badge">13 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="grid-65-35 fill" style="gap: 16px;">
+          <!-- Screen 3: Creative Matrix -->
+          <div class="app-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / marketer / creatives-nord</div>
+              <span class="chrome-label">Шаг 3 · Матрица креативов</span>
+            </div>
+            <div style="padding:12px 14px; background:#f8faff; display:flex; flex-direction:column; gap:10px; flex:1;">
+              <div class="row" style="justify-content:space-between;">
+                <strong style="font-size:12.5px;">3 концепции · Визуалы от Агента «Стилист»</strong>
+                <div class="row" style="gap:6px;">
+                  <span class="badge">Формат: 1:1 / 9:16</span>
+                  <span class="badge marketer">Лимит Telegram: 40 зн.</span>
+                </div>
+              </div>
+
+              <div class="grid-3" style="gap:10px; flex:1;">
+                <!-- Card 1 -->
+                <div class="card-sm col" style="padding:8px; gap:6px; justify-content:space-between;">
+                  <div>
+                    <div class="row" style="justify-content:space-between; margin-bottom:4px;">
+                      <span class="badge stylist" style="font-size:9px; padding:1px 6px;">Угол: Боль</span>
+                      <span class="mono" style="font-size:9px; color:var(--tutor);">34/40 ✓</span>
+                    </div>
+                    <img src="assets/marketer-product.jpg" alt="Креатив 1" style="width:100%; aspect-ratio:1/1; max-height:165px; object-fit:cover; border-radius:8px;" />
+                    <div style="font-size:11.5px; font-weight:800; margin-top:6px; line-height:1.25;">Ноутбук сухой. Кофе горячий.</div>
+                    <div style="font-size:9.5px; color:var(--ink-2); margin-top:3px; line-height:1.3;">Клапан 360° держит герметичность даже в переполненном рюкзаке.</div>
+                  </div>
+                  <div class="col" style="gap:4px;">
+                    <span class="badge" style="font-size:9px; justify-content:center;">CTA: Заказать за 2 490 ₽</span>
+                    <button class="mock-btn marketer ad-test-toggle" data-selected="true" style="width:100%; font-size:10px;">✓ В тесте</button>
+                  </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card-sm col" style="padding:8px; gap:6px; justify-content:space-between;">
+                  <div>
+                    <div class="row" style="justify-content:space-between; margin-bottom:4px;">
+                      <span class="badge marketer" style="font-size:9px; padding:1px 6px;">Угол: Цифра</span>
+                      <span class="mono" style="font-size:9px; color:var(--tutor);">31/40 ✓</span>
+                    </div>
+                    <img src="assets/marketer-lifestyle.jpg" alt="Креатив 2" style="width:100%; aspect-ratio:1/1; max-height:165px; object-fit:cover; border-radius:8px;" />
+                    <div style="font-size:11.5px; font-weight:800; margin-top:6px; line-height:1.25;">12 часов тепла без розетки</div>
+                    <div style="font-size:9.5px; color:var(--ink-2); margin-top:3px; line-height:1.3;">От утреннего дождя до вечерней дороги домой — вкус не остывает.</div>
+                  </div>
+                  <div class="col" style="gap:4px;">
+                    <span class="badge" style="font-size:9px; justify-content:center;">CTA: Проверить цвета</span>
+                    <button class="mock-btn marketer ad-test-toggle" data-selected="true" style="width:100%; font-size:10px;">✓ В тесте</button>
+                  </div>
+                </div>
+
+                <!-- Card 3 (QA warning) -->
+                <div class="card-sm col" style="padding:8px; gap:6px; justify-content:space-between; border-color:var(--amber-border); background:#fffdf5;">
+                  <div>
+                    <div class="row" style="justify-content:space-between; margin-bottom:4px;">
+                      <span class="badge amber" style="font-size:9px; padding:1px 6px;">Угол: Подарок</span>
+                      <span class="mono" style="font-size:9px; color:var(--amber);">QA ⚠</span>
+                    </div>
+                    <div style="position:relative;">
+                      <img src="assets/marketer-product.jpg" alt="Креатив 3" style="width:100%; aspect-ratio:1/1; max-height:165px; object-fit:cover; border-radius:8px; filter:contrast(1.06) brightness(0.95);" />
+                      <span style="position:absolute; bottom:6px; left:6px; right:6px; background:rgba(15,23,42,0.82); color:#fde68a; font-size:9px; font-weight:700; padding:3px 6px; border-radius:6px; text-align:center;">⚠ Слово «лучшая» → заменить</span>
+                    </div>
+                    <div style="font-size:11.5px; font-weight:800; margin-top:6px; line-height:1.25;">2 кружки в подарочной коробке</div>
+                    <div style="font-size:9.5px; color:var(--ink-2); margin-top:3px; line-height:1.3;">Выгода 10% на парный набор для коллеги или близких.</div>
+                  </div>
+                  <div class="col" style="gap:4px;">
+                    <span class="badge" style="font-size:9px; justify-content:center;">CTA: Собрать набор</span>
+                    <button class="mock-btn ad-test-toggle" data-selected="false" style="width:100%; font-size:10px;">+ В тест</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row" style="justify-content:space-between; font-size:10px; color:var(--muted);">
+                <span>↻ Сгенерировать ещё 5 вариаций заголовков для лучшего угла</span>
+                <span>В основе: <strong>только реальные фото и факты</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screen 4: Launch Blueprint & QA Gate -->
+          <div class="app-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / marketer / launch-qa</div>
+              <span class="chrome-label">Шаг 4 · Approval Gate</span>
+            </div>
+            <div style="padding:12px 14px; display:flex; flex-direction:column; gap:9px; flex:1; background:#fff;">
+              <div class="row" style="justify-content:space-between;">
+                <strong style="font-size:13px;">План запуска и QA</strong>
+                <span class="badge amber">Ждёт аппрува</span>
+              </div>
+
+              <!-- Funnel budget -->
+              <div style="background:#f8fafc; border:1px solid var(--border); border-radius:10px; padding:9px 10px;">
+                <div class="row" style="justify-content:space-between; font-size:10.5px; margin-bottom:4px;">
+                  <span>Выбрано вариантов:</span>
+                  <strong id="mkTestCount" class="mono">2 из 3</strong>
+                </div>
+                <div class="row" style="justify-content:space-between; align-items:baseline;">
+                  <span style="font-size:11px; color:var(--muted);">Лимит Smoke-теста:</span>
+                  <strong id="mkTestBudget" style="font-size:20px; color:var(--marketer);" class="mono">6 000 ₽</strong>
+                </div>
+                <div style="font-size:9.5px; color:var(--muted); margin-top:3px;">3 000 ₽ / вариант · стоп-кран при CPA &gt; 650 ₽</div>
+              </div>
+
+              <!-- 3-stage test rules -->
+              <div class="col" style="gap:5px; font-size:10px;">
+                <div class="row" style="background:var(--marketer-soft); border-radius:7px; padding:5px 8px; justify-content:space-between;">
+                  <strong>1. Smoke-тест</strong><span>CTR, клики, модерация</span>
+                </div>
+                <div class="row" style="background:#f1f5f9; border-radius:7px; padding:5px 8px; justify-content:space-between;">
+                  <strong>2. Обучение</strong><span>12 000 ₽ · проверка CPA</span>
+                </div>
+                <div class="row" style="background:#f1f5f9; border-radius:7px; padding:5px 8px; justify-content:space-between;">
+                  <strong>3. Масштаб</strong><span>+15% в день при ROAS ок</span>
+                </div>
+              </div>
+
+              <!-- QA Checklist -->
+              <div style="border-top:1px solid var(--border); padding-top:7px; display:flex; flex-direction:column; gap:4px; font-size:10.5px;">
+                <strong style="font-size:10px; color:var(--muted); text-transform:uppercase;">Чеклист перед запуском</strong>
+                <div><span style="color:var(--tutor); font-weight:800;">✓</span> Цена 2 490 ₽ совпадает с сайтом</div>
+                <div><span style="color:var(--tutor); font-weight:800;">✓</span> UTM-метки и пиксель проверены</div>
+                <div><span style="color:var(--tutor); font-weight:800;">✓</span> Форматы 1:1 и 9:16 без обрезки текста</div>
+                <div><span style="color:var(--amber); font-weight:800;">⚠</span> 1 предупреждение: слово «лучшая» (исправить)</div>
+              </div>
+
+              <div class="card-tint-amber" style="padding:7px 9px; font-size:9.5px; color:#78350f; line-height:1.35;">
+                Без вашего нажатия кампания сохраняется только как <strong>черновик</strong> — деньги не списываются.
+              </div>
+
+              <div class="col" style="gap:5px; margin-top:auto;">
+                <button class="mock-btn marketer" style="width:100%; padding:8px;">Выгрузить черновик РК ✓</button>
+                <button class="mock-btn" style="width:100%; font-size:10px;">Скачать пакет (PNG + CSV)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Агент 2 «Маркетолог» · Экраны 3–4 (интерактивный расчёт бюджета)</span>
+        <span>Следующий раздел: Агент 3 «Репетитор для школьников»</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 14: TUTOR CONCEPT & FLOW ==================== -->
+    <section class="slide" data-title="Репетитор: концепция и педагогика" data-chapter="Агент 3 · Репетитор">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow tutor">07 · Агент 3 «Репетитор» — закрытие пробелов по школьным предметам</span>
+          <h2 class="slide-title">Учить думать, а не списывать: Сократ-архитектура + родитель</h2>
+          <p class="slide-sub">По исследованиям 2025 г. (Harvard RCT) педагогический UX даёт в разы больший эффект, чем просто «мощная LLM»</p>
+        </div>
+        <span class="slide-num-badge">14 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="flow-strip">
+          <div class="flow-step" style="border-color: var(--tutor-border);">
+            <span class="step-num tutor">1</span>
+            <strong style="font-size:14px;">Диагностика и фото</strong>
+            <p class="card-text">Выбор класса и предмета, тепловая карта прошлых пробелов, скан тетради (OCR) или тема к контрольной.</p>
+            <span class="badge tutor" style="margin-top:auto; width:fit-content;">Экран 1</span>
+          </div>
+          <div class="flow-step" style="border-color: var(--tutor-border);">
+            <span class="step-num tutor">2</span>
+            <strong style="font-size:14px;">Сократовский урок</strong>
+            <p class="card-text">Диалог + интерактивная доска. Запрет прямого ответа, лестница из 3 уровней подсказок, разбор типа ошибки.</p>
+            <span class="badge tutor" style="margin-top:auto; width:fit-content;">Экран 2 · Live</span>
+          </div>
+          <div class="flow-step" style="border-color: var(--tutor-border);">
+            <span class="step-num tutor">3</span>
+            <strong style="font-size:14px;">Закрепление квизом</strong>
+            <p class="card-text">Похожее задание для самостоятельного решения, похвала за усилие и чёткая точка окончания (15–25 мин).</p>
+            <span class="badge tutor" style="margin-top:auto; width:fit-content;">Экран 3</span>
+          </div>
+          <div class="flow-step" style="border-color: var(--tutor-border);">
+            <span class="step-num tutor">4</span>
+            <strong style="font-size:14px;">Кабинет родителя</strong>
+            <p class="card-text">PIN-вход для взрослых: карта пробелов по темам, лог диалога, статистика попыток списать, лимит времени.</p>
+            <span class="badge tutor" style="margin-top:auto; width:fit-content;">Экран 4</span>
+          </div>
+        </div>
+
+        <div class="grid-3 fill" style="margin-top: 6px;">
+          <div class="card col" style="justify-content:space-between;">
+            <div>
+              <div class="card-title" style="color:var(--tutor);">5 защитных слоёв (по опыту Khanmigo)</div>
+              <ul class="check-list" style="margin-top:8px;">
+                <li><span class="check-ic tutor">1</span><span><strong>RAG по школьной программе:</strong> только одобренные учебники и формулы, без открытого мусора.</span></li>
+                <li><span class="check-ic tutor">2</span><span><strong>Скрытый эталон решения:</strong> агент сверяет шаги ученика с проверенным ответом, не показывая его.</span></li>
+                <li><span class="check-ic tutor">3</span><span><strong>Фильтр-валидатор:</strong> отдельный классификатор проверяет, не просочился ли готовый ответ.</span></li>
+                <li><span class="check-ic tutor">4</span><span><strong>Анти-стресс тон:</strong> короткие реплики (≤80 слов), понятный язык класса, поддержка при ошибке.</span></li>
+                <li><span class="check-ic tutor">5</span><span><strong>Ограничение сессий:</strong> защита от «сделать всю домашку через ИИ за 5 минут».</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card col" style="justify-content:space-between; background:var(--tutor-soft); border-color:var(--tutor-border);">
+            <div>
+              <div class="card-title" style="color:#065f46;">Антипаттерн vs Наш подход</div>
+              <div style="background:#fef2f2; border:1px solid #fecaca; border-radius:10px; padding:10px; margin-top:8px;">
+                <div style="font-size:10px; font-weight:800; color:#b91c1c;">✗ Обычный чат-бот (ГДЗ)</div>
+                <div style="font-size:11.5px; color:#7f1d1d; margin-top:3px; line-height:1.38;">«2(x − 3) = 10 → 2x − 6 = 10 → 2x = 16 → Ответ: x = 8. Удачи!»</div>
+              </div>
+              <div style="background:#ffffff; border:1.5px solid var(--tutor); border-radius:10px; padding:10px; margin-top:10px;">
+                <div style="font-size:10px; font-weight:800; color:var(--tutor);">✓ Наш Репетитор (Сократ)</div>
+                <div style="font-size:11.5px; color:#064e3b; margin-top:3px; line-height:1.38;">«Молодец, что начал! На первом шаге нужно умножить 2 на <em>оба</em> числа в скобках. Какой знак получится перед 6?»</div>
+              </div>
+            </div>
+            <div style="font-size:10.5px; color:#047857; font-weight:700;">Ученик сам приходит к x = 8 и запоминает правило знаков.</div>
+          </div>
+
+          <div class="card col" style="justify-content:space-between;">
+            <div>
+              <div class="card-title">Две персоны в одном агенте</div>
+              <div class="card-sm" style="margin-top:8px; background:#f8fafc;">
+                <strong style="font-size:12px;">👦 Ребёнок (основной клиент)</strong>
+                <p class="card-text" style="margin-top:3px;">Минимум текста, крупные кнопки подсказок, визуальная доска, спокойные микро-достижения без токсичной геймификации.</p>
+              </div>
+              <div class="card-sm" style="margin-top:8px; background:#f8fafc;">
+                <strong style="font-size:12px;">👩 Родитель (плательщик и контроль)</strong>
+                <p class="card-text" style="margin-top:3px;">Вход по PIN. Видит, <em>почему</em> снижалась оценка, какие темы закрыты и сколько минут занимался ребёнок.</p>
+              </div>
+            </div>
+            <span class="badge tutor" style="width:fit-content;">Возрастные режимы: 1–4 / 5–8 / 9–11 кл.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Агент 3 «Репетитор» · Концепция</span>
+        <span>Источники: Khanmigo, Duolingo Max, Claude Learning Mode, Kestin et al. (Scientific Reports, 2025)</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 15: TUTOR SCREENS 1-2 ==================== -->
+    <section class="slide" data-title="Репетитор: Диагностика и Сократ-урок (Live)" data-chapter="Агент 3 · Репетитор">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow tutor">07 · Агент 3 «Репетитор» — Экраны 1 и 2</span>
+          <h2 class="slide-title">Скан тетради → пошаговый Сократовский разбор на доске</h2>
+          <p class="slide-sub">Нажмите кнопки «Подсказка 1», «Подсказка 2» или «Похожий пример» в макете — ответ не раскрывается сразу</p>
+        </div>
+        <span class="slide-num-badge">15 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="grid-8-12 fill" style="gap: 16px;">
+          <!-- Screen 1: Diagnosis + OCR Notebook -->
+          <div class="app-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / tutor / start</div>
+              <span class="chrome-label">Шаг 1 · Вход и OCR</span>
+            </div>
+            <div style="padding:14px 16px; display:flex; flex-direction:column; gap:10px; flex:1; background:#f7fcf9;">
+              <div class="row" style="justify-content:space-between;">
+                <div>
+                  <strong style="font-size:14px;">Привет, Артём!</strong>
+                  <div style="font-size:10.5px; color:var(--muted);">7 класс · Осталось 22 мин из дневного лимита</div>
+                </div>
+                <span class="badge tutor">🔒 Сократ-режим</span>
+              </div>
+
+              <div class="row-wrap" style="gap:5px;">
+                <span class="badge tutor">Алгебра</span>
+                <span class="badge">Русский</span>
+                <span class="badge">Физика</span>
+                <span class="badge">Английский</span>
+              </div>
+
+              <!-- Notebook OCR preview -->
+              <div class="math-sheet">
+                <div style="position:absolute; top:6px; right:8px; font-family:var(--font-sans); font-size:9px; font-weight:800; color:var(--tutor); background:#ecfdf5; border:1px solid #a7f3d0; padding:2px 6px; border-radius:999px;">OCR распознано ✓</div>
+                <div style="font-size:11px; color:#64748b; font-family:var(--font-sans); margin-bottom:4px;">Фото тетради · Задание №4</div>
+                <div style="font-size:19px; font-style:italic; font-weight:700; letter-spacing:0.02em;">2(x − 3) = 10</div>
+                <div style="font-size:14px; font-style:italic; margin-top:4px; text-decoration:underline wavy rgba(220,38,38,0.65);">2x − 3 = 10 → x = 6,5 ?</div>
+              </div>
+
+              <!-- Gap bars -->
+              <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:9px 11px;">
+                <div style="font-size:9.5px; font-weight:800; color:var(--muted); text-transform:uppercase; margin-bottom:6px;">Карта тем (Алгебра, 7 кл.)</div>
+                <div class="col" style="gap:6px; font-size:10.5px;">
+                  <div>
+                    <div class="row" style="justify-content:space-between; margin-bottom:2px;"><span>Дроби и общий знаменатель</span><strong style="color:var(--red);">42% ⚠</strong></div>
+                    <div class="bar-track" style="height:6px;"><div class="bar-fill" style="width:42%; background:var(--red);"></div></div>
+                  </div>
+                  <div>
+                    <div class="row" style="justify-content:space-between; margin-bottom:2px;"><span>Раскрытие скобок</span><strong style="color:var(--amber);">64%</strong></div>
+                    <div class="bar-track" style="height:6px;"><div class="bar-fill" style="width:64%; background:var(--amber);"></div></div>
+                  </div>
+                  <div>
+                    <div class="row" style="justify-content:space-between; margin-bottom:2px;"><span>Линейные уравнения</span><strong style="color:var(--tutor);">81%</strong></div>
+                    <div class="bar-track" style="height:6px;"><div class="bar-fill" style="width:81%; background:var(--tutor);"></div></div>
+                  </div>
+                </div>
+              </div>
+
+              <button class="mock-btn tutor" style="margin-top:auto; width:100%; padding:9px;">Разобрать ошибку в №4 вместе →</button>
+            </div>
+          </div>
+
+          <!-- Screen 2: Socratic Split Studio -->
+          <div class="app-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / tutor / lesson-brackets</div>
+              <span class="chrome-label">Шаг 2 · Интерактивный разбор</span>
+            </div>
+            <div class="app-body">
+              <!-- Left Socratic Chat -->
+              <div style="width: 52%; border-right:1px solid var(--border); padding:12px; display:flex; flex-direction:column; gap:7px; background:#fff;">
+                <div class="row" style="justify-content:space-between;">
+                  <div class="row" style="gap:5px;">
+                    <span class="agent-icon-sq sm tutor" style="width:23px; height:23px; font-size:11px;">◆</span>
+                    <strong style="font-size:11.5px;">Репетитор · Шаг 2 из 4</strong>
+                  </div>
+                  <span class="badge tutor" style="font-size:9px;">Без ГДЗ</span>
+                </div>
+
+                <div class="chat-bubble user">Скажи просто, какой там ответ?</div>
+                <div class="chat-bubble ai tutor">
+                  Я не выдаю готовый ответ — так мозг не запомнит правило 😊 Но мы разберём за 2 минуты! Посмотри на свою запись: <span class="mono">2x − 3 = 10</span>. На что нужно умножить <strong>2</strong>, когда раскрываем скобки?
+                </div>
+                <div class="chat-bubble user">А, на −3 тоже? Значит 2x − 6 = 10?</div>
+                <div class="chat-bubble ai tutor">
+                  Точно! Отлично поймал ошибку 🎉 Теперь нужно оставить <span class="mono">2x</span> слева. Как перенесём <strong>−6</strong> в правую сторону?
+                </div>
+
+                <!-- Interactive Hint Ladder -->
+                <div style="border-top:1px solid var(--border); padding-top:6px;">
+                  <div style="font-size:9.5px; font-weight:800; color:var(--muted); margin-bottom:4px;">Нужна помощь? (нажми уровень):</div>
+                  <div class="row-wrap" style="gap:5px;">
+                    <button class="mock-btn" data-hint-target="hint1" style="font-size:9.5px; padding:4px 7px;">💡 Подсказка 1</button>
+                    <button class="mock-btn" data-hint-target="hint2" style="font-size:9.5px; padding:4px 7px;">📘 Правило</button>
+                    <button class="mock-btn" data-hint-target="hint3" style="font-size:9.5px; padding:4px 7px;">⇄ Похожий пример</button>
+                  </div>
+                </div>
+
+                <div id="hint1" class="hint-step"><strong>Подсказка 1:</strong> Представь весы — чтобы убрать −6 слева, нужно <em>прибавить 6</em> к обеим частям.</div>
+                <div id="hint2" class="hint-step"><strong>Правило переноса:</strong> При переносе слагаемого через знак «=» его знак меняется на противоположный (− → +).</div>
+                <div id="hint3" class="hint-step"><strong>Похожий пример:</strong> <span class="mono">3x − 4 = 11 → 3x = 11 + 4 = 15 → x = 5</span>. Теперь сделай так же со своим!</div>
+
+                <div style="margin-top:auto; background:#f8fafc; border:1px solid var(--border); border-radius:8px; padding:6px 9px; font-size:10px; color:var(--muted); display:flex; justify-content:space-between;">
+                  <span>Введи свой следующий шаг…</span>
+                  <span>🎤 Голос</span>
+                </div>
+              </div>
+
+              <!-- Right Interactive Board -->
+              <div style="flex:1; background:#f7fcf9; padding:12px; display:flex; flex-direction:column; gap:9px; min-width:0;">
+                <div class="row" style="justify-content:space-between;">
+                  <strong style="font-size:12px;">Доска решения</strong>
+                  <span class="badge tutor">Прогресс 50%</span>
+                </div>
+                <div class="bar-track" style="height:6px;"><div class="bar-fill" style="width:50%; background:var(--tutor);"></div></div>
+
+                <div class="math-sheet" style="display:flex; flex-direction:column; gap:8px; font-size:14.5px; padding-left:20px;">
+                  <div><span style="font-family:var(--font-sans); font-size:9px; color:#64748b; display:block;">Условие</span><strong class="mono">2(x − 3) = 10</strong></div>
+                  <div style="color:var(--tutor);"><span style="font-family:var(--font-sans); font-size:9px; color:var(--tutor); display:block;">✓ Шаг 1 — ты исправил сам!</span><strong class="mono">2x − 6 = 10</strong></div>
+                  <div style="background:#fffbeb; border:1px dashed #f59e0b; border-radius:6px; padding:5px 7px;">
+                    <span style="font-family:var(--font-sans); font-size:9px; color:#b45309; display:block;">⟳ Шаг 2 — перенеси −6</span>
+                    <strong class="mono" style="color:#b45309;">2x = 10 [?] 6</strong>
+                  </div>
+                  <div style="opacity:0.4;"><span style="font-family:var(--font-sans); font-size:9px; display:block;">Шаг 3 — найди x</span><strong class="mono">x = ___</strong></div>
+                </div>
+
+                <div class="card-tint-tutor" style="padding:8px 10px; font-size:10px; line-height:1.35;">
+                  <strong>Типичная ловушка:</strong> 7 из 10 учеников умножают 2 только на x и забывают про −3. Ты уже научился её замечать!
+                </div>
+
+                <button class="mock-btn" style="margin-top:auto; width:100%; font-size:10px;">Объяснить картинкой с весами</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Агент 3 «Репетитор» · Экраны 1–2 (кликните по кнопкам подсказок в макете)</span>
+        <span>Следующий слайд: закрепление и кабинет родителя</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 16: TUTOR SCREENS 3-4 ==================== -->
+    <section class="slide" data-title="Репетитор: Закрепление и Кабинет родителя" data-chapter="Агент 3 · Репетитор">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow tutor">07 · Агент 3 «Репетитор» — Экраны 3 и 4</span>
+          <h2 class="slide-title">Фиксируем навык мини-квизом → даём родителю прозрачность</h2>
+          <p class="slide-sub">Чёткий конец сессии предотвращает выгорание ребёнка, а дашборд взрослого доказывает пользу подписки</p>
+        </div>
+        <span class="slide-num-badge">16 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="grid-8-12 fill" style="gap: 16px;">
+          <!-- Screen 3: Micro-quiz & Session Endpoint -->
+          <div class="app-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / tutor / check-done</div>
+              <span class="chrome-label">Шаг 3 · Мини-квиз и финиш</span>
+            </div>
+            <div style="padding:14px 16px; display:flex; flex-direction:column; gap:10px; flex:1; background:#f7fcf9;">
+              <div style="background:#fff; border:1.5px solid var(--tutor-border); border-radius:12px; padding:10px 12px;">
+                <span class="badge tutor" style="margin-bottom:5px;">Закрепление · 1 из 2</span>
+                <div style="font-size:12px; font-weight:700; margin-bottom:6px;">Реши похожее самостоятельно:</div>
+                <div class="mono" style="font-size:18px; font-weight:800; color:#1e3a8a; background:#fffdf7; border:1px solid #d6d3c4; border-radius:8px; padding:8px; text-align:center;">3(x − 2) = 12</div>
+                <div class="grid-3" style="gap:6px; margin-top:8px;">
+                  <div style="border:1px solid var(--border); border-radius:8px; padding:6px; text-align:center; font-size:12px; font-weight:700;">x = 4</div>
+                  <div style="background:var(--tutor-soft); border:1.5px solid var(--tutor); border-radius:8px; padding:6px; text-align:center; font-size:12px; font-weight:800; color:var(--tutor);">x = 6 ✓</div>
+                  <div style="border:1px solid var(--border); border-radius:8px; padding:6px; text-align:center; font-size:12px; font-weight:700;">x = 2</div>
+                </div>
+              </div>
+
+              <div class="card-tint-tutor" style="padding:11px 12px; text-align:center;">
+                <div style="font-size:22px;">🎯</div>
+                <strong style="font-size:14px; color:#065f46;">Урок завершён за 18 минут!</strong>
+                <div style="font-size:11px; color:#047857; margin-top:3px; line-height:1.38;">Ты сам раскрыл скобки и не забыл поменять знак. Тема «Раскрытие скобок»: <strong>64% → 82%</strong>.</div>
+              </div>
+
+              <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:8px 11px; display:flex; align-items:center; justify-content:space-between; font-size:10.5px;">
+                <span>🔥 Серия занятий: <strong>4 дня подряд</strong></span>
+                <span class="badge amber">Пауза 15 мин</span>
+              </div>
+
+              <button class="mock-btn tutor" style="margin-top:auto; width:100%; padding:8px;">Готово · Отправить итог родителю</button>
+            </div>
+          </div>
+
+          <!-- Screen 4: Parent Dashboard -->
+          <div class="app-frame">
+            <div class="app-chrome">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="chrome-url">app.myai.ru / parent / dashboard</div>
+              <span class="chrome-label">Шаг 4 · Кабинет родителя (PIN)</span>
+            </div>
+            <div style="padding:14px 16px; display:flex; flex-direction:column; gap:10px; flex:1; background:#fafbfe;">
+              <div class="row" style="justify-content:space-between;">
+                <div>
+                  <strong style="font-size:14px;">Прогресс: Артём, 7 класс</strong>
+                  <div style="font-size:10.5px; color:var(--muted);">Неделя: 14–19 декабря · Алгебра и физика</div>
+                </div>
+                <span class="badge hub">🔒 Вход родителя</span>
+              </div>
+
+              <div class="grid-3" style="gap:9px;">
+                <div class="card-sm" style="padding:9px 11px;">
+                  <div class="kpi-num" style="font-size:21px; color:var(--tutor);">+19%</div>
+                  <div class="kpi-label" style="font-size:10px;">освоение алгебры за нед.</div>
+                </div>
+                <div class="card-sm" style="padding:9px 11px;">
+                  <div class="kpi-num" style="font-size:21px; color:var(--ink);">52 мин</div>
+                  <div class="kpi-label" style="font-size:10px;">3 фокусированные сессии</div>
+                </div>
+                <div class="card-sm" style="padding:9px 11px;">
+                  <div class="kpi-num" style="font-size:21px; color:var(--hub);">1 / 1</div>
+                  <div class="kpi-label" style="font-size:10px;">попытка списать мягко отбита</div>
+                </div>
+              </div>
+
+              <!-- Transparency log -->
+              <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:10px 12px;">
+                <div class="row" style="justify-content:space-between; margin-bottom:6px;">
+                  <strong style="font-size:11.5px;">Лента прозрачности диалогов</strong>
+                  <span class="badge tutor" style="font-size:9px;">Флагов безопасности: 0</span>
+                </div>
+                <div class="col" style="gap:5px; font-size:10.5px;">
+                  <div style="background:#f8fafc; border-radius:7px; padding:6px 8px;">
+                    <strong>19 дек · Алгебра:</strong> разобрал <span class="mono">2(x − 3) = 10</span>. Попросил готовый ответ — репетитор направил на правило скобок. Итог: квиз <strong>2/2</strong>.
+                    <span style="color:var(--hub); font-weight:700; margin-left:4px;">Читать чат →</span>
+                  </div>
+                  <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:7px; padding:6px 8px; color:#78350f;">
+                    <strong>Зона внимания:</strong> тема <em>«Дроби» (42%)</em> тормозит линейные уравнения. Рекомендуем мини-урок на 15 мин завтра.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Controls -->
+              <div class="grid-2" style="gap:9px; margin-top:auto;">
+                <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:9px 11px; font-size:10.5px;">
+                  <strong>Лимиты времени</strong>
+                  <div class="row" style="justify-content:space-between; margin-top:4px; color:var(--ink-2);"><span>Макс. в день:</span><strong>40 мин</strong></div>
+                  <div class="row" style="justify-content:space-between; margin-top:2px; color:var(--ink-2);"><span>Окно доступа:</span><strong>15:00–20:30</strong></div>
+                </div>
+                <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:9px 11px; font-size:10.5px;">
+                  <strong>Правила ИИ</strong>
+                  <div class="row" style="justify-content:space-between; margin-top:4px; color:var(--tutor); font-weight:700;"><span>Сократовский режим</span><span>LOCK ✓</span></div>
+                  <div class="row" style="justify-content:space-between; margin-top:2px; color:var(--ink-2);"><span>Уведомлять при фрустрации</span><strong>ВКЛ</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Агент 3 «Репетитор» · Экраны 3–4</span>
+        <span>Следующий слайд: сквозные системные состояния и библиотека UI-компонентов</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 17: SYSTEM STATES & UI KIT ==================== -->
+    <section class="slide" data-title="Системные состояния и UI-кит" data-chapter="Система">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow">08 · Системные состояния и дизайн-система</span>
+          <h2 class="slide-title">Что ломает прототипы: сбои, ожидания и переиспользуемый UI-кит</h2>
+          <p class="slide-sub">4 критических не-happy-path состояния и единый набор компонентов для Figma / разработки</p>
+        </div>
+        <span class="slide-num-badge">17 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <!-- 4 System States -->
+        <div class="grid-4" style="gap: 12px;">
+          <!-- State 1: Streaming -->
+          <div class="card col" style="gap:8px;">
+            <span class="badge hub" style="width:fit-content;">1 · Streaming / Работа</span>
+            <strong style="font-size:13px;">Не спиннер, а шаги</strong>
+            <div style="background:#f8fafc; border:1px solid var(--border); border-radius:10px; padding:9px; font-size:10.5px; display:flex; flex-direction:column; gap:5px;">
+              <div style="color:var(--tutor); font-weight:700;">✓ Считан файл отзывов (42)</div>
+              <div style="color:var(--hub); font-weight:700;">⟳ Сбор 3 углов креатива…</div>
+              <div style="color:var(--muted);">○ Проверка стоп-слов (QA)</div>
+              <div class="bar-track" style="height:5px; margin-top:2px;"><div class="bar-fill" style="width:62%; background:var(--hub);"></div></div>
+              <div class="row" style="justify-content:space-between; margin-top:2px;">
+                <span style="font-size:9.5px; color:var(--muted);">~12 сек осталось</span>
+                <span style="font-size:9.5px; color:var(--red); font-weight:700;">■ Стоп</span>
+              </div>
+            </div>
+            <p style="font-size:10.5px; color:var(--muted); line-height:1.35;">Снимает тревогу на долгих генерациях («valleys» в мультиагентных системах).</p>
+          </div>
+
+          <!-- State 2: Partial Failure -->
+          <div class="card col" style="gap:8px; border-color:var(--red-border);">
+            <span class="badge red" style="width:fit-content;">2 · Частичный сбой</span>
+            <strong style="font-size:13px;">Честный Recovery</strong>
+            <div style="background:var(--red-soft); border:1px solid var(--red-border); border-radius:10px; padding:9px; font-size:10.5px; display:flex; flex-direction:column; gap:5px;">
+              <div style="color:var(--tutor); font-weight:700;">✓ 2 фото готовы и сохранены</div>
+              <div style="color:var(--red); font-weight:700;">✕ Экспорт в 9:16 прерван (таймаут)</div>
+              <div style="color:#7f1d1d; font-size:9.5px;">Кредиты за шаг 3 не списаны.</div>
+              <div class="row-wrap" style="gap:4px; margin-top:2px;">
+                <span class="mock-btn" style="font-size:9.5px; padding:3px 7px; border-color:var(--red-border); color:var(--red);">Повторить шаг</span>
+                <span class="mock-btn" style="font-size:9.5px; padding:3px 7px;">Скачать 2</span>
+              </div>
+            </div>
+            <p style="font-size:10.5px; color:var(--muted); line-height:1.35;">Всегда разделяем «что готово» и «что упало» без стеков ошибок.</p>
+          </div>
+
+          <!-- State 3: Empty State -->
+          <div class="card col" style="gap:8px;">
+            <span class="badge" style="width:fit-content;">3 · Пустой экран</span>
+            <strong style="font-size:13px;">Подсказка первого шага</strong>
+            <div style="background:#f8fafc; border:1px dashed var(--border-strong); border-radius:10px; padding:9px; font-size:10.5px; display:flex; flex-direction:column; gap:6px;">
+              <div style="font-weight:700; color:var(--ink);">Гардероб пока пуст</div>
+              <div style="color:var(--muted); font-size:9.5px;">Загрузите 3–5 вещей или начните с готового шаблона:</div>
+              <span class="draft-chip stylist" style="font-size:9.5px;">+ Капсула для офиса</span>
+              <span class="draft-chip stylist" style="font-size:9.5px;">+ Примерить на 1 фото</span>
+            </div>
+            <p style="font-size:10.5px; color:var(--muted); line-height:1.35;">Запрет голого «Здесь ничего нет» — всегда 1–2 действия с примером.</p>
+          </div>
+
+          <!-- State 4: Interrupt & Steer -->
+          <div class="card col" style="gap:8px; border-color:var(--amber-border);">
+            <span class="badge amber" style="width:fit-content;">4 · Interrupt &amp; Steer</span>
+            <strong style="font-size:13px;">Смена курса на ходу</strong>
+            <div style="background:var(--amber-soft); border:1px solid var(--amber-border); border-radius:10px; padding:9px; font-size:10.5px; display:flex; flex-direction:column; gap:5px;">
+              <div style="color:#92400e; font-weight:700;">⏸ Пауза после шага 2</div>
+              <div style="background:#fff; border:1px solid var(--amber-border); border-radius:6px; padding:5px 7px; font-size:9.5px;">«Сделай тексты спокойнее, без восклицательных знаков»</div>
+              <div class="row" style="gap:5px;">
+                <span class="mock-btn" style="font-size:9.5px; padding:3px 7px; background:var(--amber); color:#fff; border-color:var(--amber);">Продолжить</span>
+                <span class="mock-btn" style="font-size:9.5px; padding:3px 7px;">Откатить</span>
+              </div>
+            </div>
+            <p style="font-size:10.5px; color:var(--muted); line-height:1.35;">Сохраняем прогресс, позволяем направить агента одной фразой (Esc).</p>
+          </div>
+        </div>
+
+        <!-- Component Kit Matrix -->
+        <div class="card fill" style="display:flex; flex-direction:column; justify-content:space-between;">
+          <div class="row" style="justify-content:space-between; margin-bottom:6px;">
+            <div class="card-title-lg" style="margin:0;">Библиотека переиспользуемых компонентов (Figma Component Set)</div>
+            <span class="badge hub">12 базовых атомов → 100% консистентность</span>
+          </div>
+          <div class="grid-4" style="gap:9px; font-size:11.5px;">
+            <div class="card-sm"><strong class="mono" style="color:var(--hub); font-size:11px;">DraftChip</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">Сценарий с предзаполнением (gen.ai)</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--hub); font-size:11px;">AgentCard</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">Цвет, роль, статус, 3 быстрых старта</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--hub); font-size:11px;">PlanView</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">Редактируемый список шагов агента</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--hub); font-size:11px;">ToolCallCard</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">Раскрываемая карточка вызова инструмента</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--amber); font-size:11px;">CheckpointGate</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">Пауза и аппрув перед рисковым шагом</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--hub); font-size:11px;">HandoffConnector</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">Стрелка передачи данных между агентами</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--stylist); font-size:11px;">BeforeAfterSlider</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">Pixel-parity, ≥44 px ручка, клавиатура</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--stylist); font-size:11px;">EditStackItem</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">Обратимый слой обработки с ценой</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--marketer); font-size:11px;">EvidenceBadge</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">Метки «Из данных / Гипотеза / QA»</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--tutor); font-size:11px;">HintLadder</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">3 уровня подсказок без слива ответа</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--ink); font-size:11px;">CostPill &amp; StopAll</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">Цена в кредитах и глобальный стоп</div></div>
+            <div class="card-sm"><strong class="mono" style="color:var(--tutor); font-size:11px;">ParentLock</strong><div style="font-size:10px; color:var(--muted); margin-top:2px;">PIN-защита настроек и отчётов</div></div>
+          </div>
+          <div style="font-size:10.5px; color:var(--muted); margin-top:6px;">
+            Токены цвета: единая нейтральная шкала + 4 семантических акцента (Хаб <code style="color:var(--hub);">#4F46E5</code> · Стилист <code style="color:var(--stylist);">#BE185D</code> · Маркетолог <code style="color:var(--marketer);">#2563EB</code> · Репетитор <code style="color:var(--tutor);">#059669</code>). Доступность: контраст WCAG AA ≥ 4.5:1.
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Раздел: Системные состояния и дизайн-система</span>
+        <span>Следующий финальный слайд: готовое ТЗ и дорожная карта прототипирования</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 18: FINAL PROTOTYPING BRIEF & ROADMAP ==================== -->
+    <section class="slide dark" data-title="Готовое ТЗ на прототипирование и Roadmap" data-chapter="ТЗ и план">
+      <div class="slide-head">
+        <div>
+          <span class="slide-eyebrow dark-pill">09 · Готовое ТЗ (бриф) для UX/UI-дизайнера</span>
+          <h2 class="slide-title">Объём работ, план на 4 недели и критерии приёмки</h2>
+          <p class="slide-sub">Эту страницу (и файл BRIEF.md в репозитории) можно сразу передавать в Figma / Jira / Linear</p>
+        </div>
+        <span class="slide-num-badge">18 / 18</span>
+      </div>
+
+      <div class="slide-body">
+        <div class="grid-2 fill" style="gap: 16px;">
+          <!-- Left: Roadmap & Deliverables -->
+          <div class="card-dark col" style="justify-content:space-between;">
+            <div>
+              <div style="font-size:14px; font-weight:800; color:#fff; margin-bottom:10px;">План прототипирования (4 спринта · Figma + Clickable Prototype)</div>
+              <div class="col" style="gap:9px;">
+                <div style="background:rgba(79,70,229,0.16); border:1px solid rgba(129,140,248,0.35); border-radius:11px; padding:10px 12px;">
+                  <div class="row" style="justify-content:space-between;"><strong style="font-size:12.5px; color:#c7d2fe;">Неделя 1 · Основа и Хаб</strong><span class="badge dark">3 экрана</span></div>
+                  <div style="font-size:11px; color:#cbd5e1; margin-top:3px;">IA, UI-кит (12 компонентов), Главный хаб (Desktop + Mobile), экран автомаршрутизации и Handoff.</div>
+                </div>
+                <div style="background:rgba(190,24,93,0.16); border:1px solid rgba(249,168,212,0.35); border-radius:11px; padding:10px 12px;">
+                  <div class="row" style="justify-content:space-between;"><strong style="font-size:12.5px; color:#fbcfe8;">Неделя 2 · Агент «Стилист»</strong><span class="badge dark">4 экрана</span></div>
+                  <div style="font-size:11px; color:#cbd5e1; margin-top:3px;">Бриф и приватность фото, Lookboard-капсула с заменами, Darkroom с интерактивным «До/После», экспорт.</div>
+                </div>
+                <div style="background:rgba(37,99,235,0.16); border:1px solid rgba(147,197,253,0.35); border-radius:11px; padding:10px 12px;">
+                  <div class="row" style="justify-content:space-between;"><strong style="font-size:12.5px; color:#bfdbfe;">Неделя 3 · Агент «Маркетолог»</strong><span class="badge dark">4 экрана</span></div>
+                  <div style="font-size:11px; color:#cbd5e1; margin-top:3px;">Brief Lock + URL/CSV, аудит и УТП с бейджами данных, матрица креативов, QA-чеклист и Approval Gate.</div>
+                </div>
+                <div style="background:rgba(5,150,105,0.16); border:1px solid rgba(110,231,183,0.35); border-radius:11px; padding:10px 12px;">
+                  <div class="row" style="justify-content:space-between;"><strong style="font-size:12.5px; color:#a7f3d0;">Неделя 4 · «Репетитор» и тесты</strong><span class="badge dark">4 + 4 экрана</span></div>
+                  <div style="font-size:11px; color:#cbd5e1; margin-top:3px;">OCR тетради, Сократ-диалог + доска, мини-квиз, кабинет родителя + 4 системных состояния + UX-тесты.</div>
+                </div>
+              </div>
+            </div>
+            <div style="font-size:11px; color:#94a3b8; border-top:1px solid rgba(255,255,255,0.1); padding-top:8px;">
+              Итого к сдаче: <strong style="color:#fff;">15 экранов + 4 системных состояния + UI-кит + кликабельные сценарии</strong>
+            </div>
+          </div>
+
+          <!-- Right: KPIs & Sources -->
+          <div class="col" style="gap: 14px;">
+            <div class="card-dark">
+              <div style="font-size:14px; font-weight:800; color:#fff; margin-bottom:10px;">Критерии приёмки прототипа (UX-KPI на тестах)</div>
+              <div class="grid-2" style="gap:9px;">
+                <div style="background:rgba(255,255,255,0.06); border-radius:10px; padding:9px 11px;">
+                  <div class="kpi-num" style="color:#a5b4fc; font-size:22px;">&lt; 90 с</div>
+                  <div class="kpi-label" style="color:#cbd5e1;">от входа в Хаб до первого полезного результата</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.06); border-radius:10px; padding:9px 11px;">
+                  <div class="kpi-num" style="color:#f9a8d4; font-size:22px;">&ge; 85%</div>
+                  <div class="kpi-label" style="color:#cbd5e1;">успешное завершение 3 сценариев без подсказок</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.06); border-radius:10px; padding:9px 11px;">
+                  <div class="kpi-num" style="color:#93c5fd; font-size:22px;">100%</div>
+                  <div class="kpi-label" style="color:#cbd5e1;">понимание точки аппрува бюджета у Маркетолога</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.06); border-radius:10px; padding:9px 11px;">
+                  <div class="kpi-num" style="color:#6ee7b7; font-size:22px;">0%</div>
+                  <div class="kpi-label" style="color:#cbd5e1;">прямой выдачи ответа на кейсе «Репетитор»</div>
+                </div>
+              </div>
+              <div style="font-size:11px; color:#cbd5e1; margin-top:10px; line-height:1.42;">
+                <strong>Сценарии юзабилити-тестирования (12 респондентов):</strong> 4 на Стилиста (жен./муж.), 4 на Маркетолога (предприниматели/SMB), 4 пары «родитель + школьник 6–9 кл.». Проверить happy-path, прерывание (Stop) и восстановление после сбоя.
+              </div>
+            </div>
+
+            <div class="card-dark" style="flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div style="font-size:13px; font-weight:800; color:#fff; margin-bottom:6px;">Источники исследования</div>
+                <ul style="list-style:none; font-size:10.8px; color:#cbd5e1; line-height:1.58; display:flex; flex-direction:column; gap:2px;">
+                  <li>• <strong>Gen AI Studio (gen.ai)</strong> — Picsart: агентные draft-чипы, Playground vs Agents, кредиты</li>
+                  <li>• <strong>Google Cloud UX</strong> — Generative variability, triggers, citations, prompt chips</li>
+                  <li>• <strong>Kanopy Labs &amp; AYDesign (2026)</strong> — PlanView, CheckpointGate, Handoff, Interrupt &amp; Steer</li>
+                  <li>• <strong>Nielsen UX Roundup &amp; RevelRaw (2026)</strong> — стандарты Before/After слайдеров, pixel parity</li>
+                  <li>• <strong>Wevion &amp; MindStudio (2026)</strong> — sub-agent ad workflow, brief lock, smoke-тесты</li>
+                  <li>• <strong>Khanmigo / Duolingo Max / Harvard RCT (2025)</strong> — Сократовский UX и дашборд родителя</li>
+                </ul>
+              </div>
+              <div class="row" style="justify-content:space-between; margin-top:8px;">
+                <span class="badge dark">Готовый файл ТЗ: BRIEF.md</span>
+                <span style="font-size:11px; color:#a5b4fc; font-weight:700;">Готово к запуску прототипирования ✦</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-foot">
+        <span>Финал презентации · Концепт-бриф «Мой ИИ — 3 агента»</span>
+        <span>Нажмите G для просмотра всех слайдов или кнопку «PDF» для печати</span>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- Floating Bottom Navigation HUD -->
+<nav class="deck-hud" aria-label="Навигация по презентации">
+  <button class="hud-btn" id="btnPrev" title="Предыдущий слайд (←)">←</button>
+  <span class="hud-counter" id="hudCounter">01 / 18</span>
+  <button class="hud-btn" id="btnNext" title="Следующий слайд (→)">→</button>
+  <div class="hud-progress" aria-hidden="true"><div class="hud-progress-fill" id="hudProgressFill" style="width: 5.5%;"></div></div>
+  <span class="hud-chapter" id="hudChapter">Введение</span>
+  <button class="hud-btn" id="btnOverview" title="Все слайды (G)">▦ Слайды</button>
+  <button class="hud-btn" id="btnPrint" title="Сохранить как PDF">⎙ PDF</button>
+  <button class="hud-btn" id="btnFullscreen" title="На весь экран (F)">⛶</button>
+</nav>
+
+<!-- Slide Overview Grid Modal -->
+<div class="overview-modal" id="overviewModal" role="dialog" aria-label="Обзор слайдов">
+  <div class="overview-head">
+    <div>
+      <strong style="font-size:20px;">Все 18 слайдов презентации</strong>
+      <div style="font-size:12px; color:#94a3b8; margin-top:2px;">Нажмите на любой слайд для перехода (клавиша G / Esc)</div>
+    </div>
+    <button class="hud-btn" id="btnCloseOverview">✕ Закрыть</button>
+  </div>
+  <div class="overview-grid" id="overviewGrid"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
